@@ -1,0 +1,1398 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowAura Studio | Luxury Bridal & Party Makeup Artist</title>
+
+    <!-- Google Fonts: Inter for clean UI & Playfair Display for luxury headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons for social links, ratings, and UI elements -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration for custom fonts and brand color tokens -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        rosebrand: {
+                            50: '#fff1f5',
+                            100: '#ffe0ea',
+                            200: '#ffc2d6',
+                            500: '#ec4899',
+                            600: '#db2777',
+                            700: '#be185d',
+                            900: '#831843',
+                        },
+                        goldbrand: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gradient-to-b from-rose-50/70 via-white to-amber-50/40 text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- ==================== 1. TOP NAVIGATION BAR ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/85 backdrop-blur-md border-b border-rose-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                
+                <!-- Brand Logo & Name -->
+                <a href="#home" class="flex items-center gap-2.5 group">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-rose-600 via-pink-500 to-amber-400 flex items-center justify-center text-white shadow-md shadow-rose-200 group-hover:scale-105 transition-transform">
+                        <!-- Custom SVG Sparkle/Brush Emblem -->
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif text-lg sm:text-xl font-bold bg-gradient-to-r from-rose-700 via-pink-600 to-amber-600 bg-clip-text text-transparent block leading-tight">GlowAura</span>
+                        <span class="text-[10px] uppercase tracking-widest text-slate-500 font-semibold block">Makeup Studio</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu Links -->
+                <nav class="hidden md:flex items-center gap-1 lg:gap-2">
+                    <a href="#home" class="px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-700 hover:text-rose-600 hover:bg-rose-50 transition">Home</a>
+                    <a href="#about" class="px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-700 hover:text-rose-600 hover:bg-rose-50 transition">About</a>
+                    <a href="#gallery" class="px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-700 hover:text-rose-600 hover:bg-rose-50 transition">Gallery</a>
+                    <a href="#reviews" class="px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-700 hover:text-rose-600 hover:bg-rose-50 transition">Reviews</a>
+                    <button type="button" data-open-modal="bookingModal" class="px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-700 hover:text-rose-600 hover:bg-rose-50 transition">Booking</button>
+                    <button type="button" data-open-modal="bookingModal" class="ml-1.5 px-4 py-2 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 border-b-4 border-rose-800/40 shadow-md shadow-rose-200 hover:-translate-y-0.5 active:translate-y-0 transition">
+                        Contact Now
+                    </button>
+                </nav>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button id="mobileMenuBtn" aria-label="Open Navigation Menu" class="md:hidden p-2.5 rounded-xl text-rose-700 bg-rose-50 hover:bg-rose-100 transition">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-rose-100 px-4 pt-2 pb-4 space-y-1.5 shadow-xl rounded-b-2xl">
+            <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-rose-50 hover:text-rose-600">Home</a>
+            <a href="#about" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-rose-50 hover:text-rose-600">About Artist</a>
+            <a href="#gallery" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-rose-50 hover:text-rose-600">Photo Gallery</a>
+            <a href="#reviews" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-rose-50 hover:text-rose-600">Reviews &amp; Ratings</a>
+            <button type="button" data-open-modal="bookingModal" class="mobile-nav-link w-full text-left block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-rose-50 hover:text-rose-600">Booking</button>
+            <button type="button" data-open-modal="bookingModal" class="mobile-nav-link w-full text-center mt-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-rose-600 to-amber-500 border-b-4 border-rose-800/40 shadow-md">Contact Now</button>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO BANNER SLIDESHOW ==================== -->
+    <section id="home" class="relative pt-16">
+        <div class="relative w-full h-[50vh] min-h-[330px] max-h-[430px] overflow-hidden bg-slate-900">
+            
+            <!-- Slides Container (Populated dynamically from HERO_SLIDES config) -->
+            <div id="heroSlidesContainer" class="relative w-full h-full"></div>
+
+            <!-- Rich Colorful Gradient Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-950/85 via-rose-950/60 to-amber-900/35 z-10"></div>
+
+            <!-- Hero Overlay Content -->
+            <div class="absolute inset-0 z-20 flex items-center">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                    <div class="max-w-xl">
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-amber-300 text-xs font-semibold tracking-wide mb-3">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            5+ Years Exp. &bull; Certified Makeup Artist
+                        </span>
+
+                        <h1 id="heroTitle" class="font-serif text-2xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-2.5 transition-opacity duration-500">
+                            Enhancing Your Natural <span class="bg-gradient-to-r from-rose-300 via-pink-200 to-amber-300 bg-clip-text text-transparent">Bridal Radiance</span>
+                        </h1>
+
+                        <p id="heroSubtitle" class="text-xs sm:text-sm text-rose-100/90 leading-relaxed mb-5 max-w-lg transition-opacity duration-500">
+                            Flawless HD, Airbrush, Reception &amp; Editorial transformations tailored to your unique skin tone and dream wedding look.
+                        </p>
+
+                        <div class="flex flex-wrap items-center gap-3">
+                            <button type="button" data-open-modal="bookingModal" class="px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 border-b-4 border-rose-900/50 shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition flex items-center gap-2">
+                                <i class="fa-regular fa-calendar-check"></i> Book Now
+                            </button>
+                            <a href="#gallery" class="px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-white/15 backdrop-blur-md border border-white/30 border-b-4 border-b-white/40 hover:bg-white/25 hover:-translate-y-0.5 transition flex items-center gap-2">
+                                <i class="fa-regular fa-images"></i> View Gallery
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Controls (Prev/Next + Dots) -->
+            <div class="absolute bottom-4 left-0 right-0 z-30 flex items-center justify-between max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div id="heroDots" class="flex items-center gap-2"></div>
+                <div class="flex items-center gap-2">
+                    <button id="prevSlideBtn" aria-label="Previous Slide" class="w-9 h-9 rounded-full bg-white/15 hover:bg-rose-600 text-white backdrop-blur-md border border-white/25 flex items-center justify-center text-sm transition">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button id="nextSlideBtn" aria-label="Next Slide" class="w-9 h-9 rounded-full bg-white/15 hover:bg-rose-600 text-white backdrop-blur-md border border-white/25 flex items-center justify-center text-sm transition">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. COMPACT ABOUT / BIO + 3D EXPERIENCE BOX ==================== -->
+    <section id="about" class="py-8 sm:py-10 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-xl mx-auto mb-6">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-rose-600 bg-rose-100 px-3.5 py-1 rounded-full">Meet The Artist</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-2">About &amp; Credentials</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+                
+                <!-- 3D Artist Photo Box + Name Below + Social Links Below Name -->
+                <div class="md:col-span-4 flex flex-col items-center">
+                    <div class="w-full max-w-[260px] bg-white p-3.5 rounded-2xl border border-rose-200 border-b-[5px] border-b-rose-300 shadow-[0_14px_26px_-10px_rgba(225,29,72,0.22)] hover:-translate-y-1 transition-all duration-300 text-center">
+                        
+                        <!-- Framed Photo Box -->
+                        <div class="relative rounded-xl overflow-hidden bg-gradient-to-br from-rose-200 via-pink-100 to-amber-100 p-1 shadow-inner">
+                            <img id="artistPhoto"
+                                 src="https://placehold.co/500x500/831843/fde68a?text=Artist+Portrait%0A(images/artist.jpg)"
+                                 onerror="this.src='https://placehold.co/500x500/831843/fde68a?text=Artist+Portrait'"
+                                 alt="Lead Makeup Artist"
+                                 class="w-full h-48 object-cover rounded-lg">
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur text-rose-700 text-[10px] font-bold px-2.5 py-1 rounded-full shadow flex items-center gap-1">
+                                <i class="fa-solid fa-certificate text-amber-500"></i> Certified
+                            </span>
+                        </div>
+
+                        <!-- Artist Name Below Photo -->
+                        <div class="mt-2.5">
+                            <h3 class="font-serif text-xl font-bold text-slate-900 leading-tight">Ananya Sen</h3>
+                            <p class="text-xs font-medium text-rose-600 mt-0.5">Bridal &amp; Glam Makeup Artist</p>
+                        </div>
+
+                        <!-- Social Links Below Name -->
+                        <div class="mt-3 pt-2.5 border-t border-rose-100 flex items-center justify-center gap-2.5">
+                            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="w-8 h-8 rounded-lg bg-gradient-to-tr from-amber-500 via-pink-500 to-purple-600 text-white border-b-2 border-purple-900/30 flex items-center justify-center shadow hover:-translate-y-0.5 transition">
+                                <i class="fa-brands fa-instagram text-sm"></i>
+                            </a>
+                            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="w-8 h-8 rounded-lg bg-blue-600 text-white border-b-2 border-blue-900/40 flex items-center justify-center shadow hover:-translate-y-0.5 transition">
+                                <i class="fa-brands fa-facebook-f text-sm"></i>
+                            </a>
+                            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube" class="w-8 h-8 rounded-lg bg-red-600 text-white border-b-2 border-red-900/40 flex items-center justify-center shadow hover:-translate-y-0.5 transition">
+                                <i class="fa-brands fa-youtube text-sm"></i>
+                            </a>
+                            <a href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-8 h-8 rounded-lg bg-emerald-500 text-white border-b-2 border-emerald-800/40 flex items-center justify-center shadow hover:-translate-y-0.5 transition">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Compact Bio + Single 3D Experience & Certified Box -->
+                <div class="md:col-span-8 space-y-4">
+                    <!-- Short Bio 3D Box -->
+                    <div class="bg-white p-4 sm:p-5 rounded-2xl border border-rose-200 border-b-[5px] border-b-rose-300 shadow-[0_12px_22px_-10px_rgba(225,29,72,0.16)] hover:-translate-y-0.5 transition-all duration-300">
+                        <h3 class="font-serif text-lg sm:text-xl font-bold text-slate-900 mb-1.5">Crafting Timeless Beauty For Every Occasion</h3>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                            Specializing in luxury HD &amp; Airbrush Bridal, Reception, Party, and Model makeup using 100% authentic international brands (MAC, Huda Beauty, Charlotte Tilbury, NARS &amp; Dior) for glowing, long-lasting looks.
+                        </p>
+                    </div>
+
+                    <!-- Short & Stylish 3D Experience & Certified Box -->
+                    <div class="bg-gradient-to-br from-rose-700 via-pink-700 to-purple-800 p-4 sm:p-5 rounded-2xl text-white border border-rose-400/30 border-b-[5px] border-b-purple-950 shadow-[0_14px_26px_-10px_rgba(131,24,67,0.4)] hover:-translate-y-0.5 transition-all duration-300">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-amber-400 to-yellow-200 text-rose-900 flex items-center justify-center shrink-0 shadow border-b-2 border-amber-600/50">
+                                <i class="fa-solid fa-award text-2xl"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-2.5 py-0.5 rounded-full bg-white/15 text-amber-300 text-[10px] font-bold uppercase tracking-wider mb-1">
+                                    Verified Professional
+                                </span>
+                                <h3 class="font-serif text-lg sm:text-2xl font-bold text-white leading-snug">
+                                    5+ Years Experience &amp; Certified Makeup Artist
+                                </h3>
+                                <p class="text-rose-100/90 text-xs mt-0.5">
+                                    HD Bridal &bull; Airbrush Waterproof &bull; Reception Glam &bull; Party &amp; Model Styling
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. SMART DYNAMIC PHOTO GALLERY ==================== -->
+    <section id="gallery" class="py-8 sm:py-10 bg-gradient-to-b from-white via-rose-50/60 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Gallery Header -->
+            <div class="text-center max-w-2xl mx-auto mb-5">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-pink-600 bg-pink-100 px-3.5 py-1 rounded-full">Portfolio Showcase</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-2">Our Signature Makeup Gallery</h2>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div id="galleryTabs" class="flex flex-wrap items-center justify-center gap-2 mb-5">
+                <!-- Tabs are rendered dynamically with live photo counts -->
+            </div>
+
+            <!-- Active Category Info Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3.5 px-1 text-xs text-slate-500">
+                <div id="galleryStatusText" class="font-medium text-slate-700">Loading latest photos...</div>
+                <div id="gallerySyncBadge" class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-rose-600 bg-rose-50 px-2.5 py-1 rounded-full border border-rose-200">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i> Auto-Sorted: Newest Uploads First
+                </div>
+            </div>
+
+            <!-- Gallery Grid Container -->
+            <div id="galleryGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+                <!-- Photos auto-generated by JavaScript based on GALLERY_CONFIG -->
+            </div>
+
+            <!-- Load More Button -->
+            <div id="loadMoreWrapper" class="text-center mt-6 hidden">
+                <button id="loadMoreBtn" class="px-6 py-2.5 rounded-full text-sm font-semibold text-rose-700 bg-white border border-rose-200 border-b-4 border-b-rose-300 hover:bg-rose-600 hover:text-white hover:border-rose-700 shadow transition">
+                    Load More Photos <i class="fa-solid fa-chevron-down ml-1.5"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. COMPACT REVIEWS & RATINGS SECTION ==================== -->
+    <section id="reviews" class="py-8 sm:py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Header, Average Rating 3D Box & Write Review Button -->
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-widest text-amber-600 bg-amber-100 px-3.5 py-1 rounded-full">Client Love</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-2">Reviews &amp; Ratings</h2>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3">
+                    <!-- Overall Rating 3D Card -->
+                    <div class="flex items-center gap-3 bg-white px-4 py-2 rounded-xl border border-amber-200 border-b-4 border-b-amber-300 shadow-sm">
+                        <div id="avgRatingDisplay" class="font-serif text-2xl font-bold text-slate-900">5.0</div>
+                        <div>
+                            <div class="text-amber-400 text-[11px] flex gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <div id="totalReviewsDisplay" class="text-[11px] text-slate-500 font-medium">4 verified reviews</div>
+                        </div>
+                    </div>
+
+                    <!-- Open Write Review Modal Button -->
+                    <button type="button" data-open-modal="reviewModal" class="px-5 py-2.5 rounded-xl font-semibold text-white bg-gradient-to-r from-amber-500 via-rose-500 to-pink-600 border-b-4 border-rose-800/50 shadow-md hover:-translate-y-0.5 active:translate-y-0 transition flex items-center gap-2 text-xs sm:text-sm">
+                        <i class="fa-solid fa-pen-to-square"></i> Write a Review
+                    </button>
+                </div>
+            </div>
+
+            <!-- Compact 3D Reviews Grid -->
+            <div id="reviewsList" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <!-- Populated via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. COMPACT 3D BOOK NOW & CONTACT CTA BOX ==================== -->
+    <section id="booking" class="py-7 sm:py-8">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-rose-700 via-pink-600 to-amber-500 rounded-2xl p-5 sm:p-6 text-white border border-rose-300/40 border-b-[6px] border-b-rose-900 shadow-[0_16px_30px_-12px_rgba(225,29,72,0.45)] flex flex-col md:flex-row items-center justify-between gap-5 text-center md:text-left">
+                <div>
+                    <span class="inline-block px-3 py-0.5 rounded-full bg-white/20 text-[10px] font-bold uppercase tracking-wider mb-1.5">Ready To Glow?</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold leading-tight">Book Your Makeup Slot Today</h2>
+                    <p class="text-rose-100 mt-1 text-xs sm:text-sm">
+                        <i class="fa-solid fa-location-dot text-amber-200 mr-1"></i> Park Street, Kolkata &bull; <i class="fa-solid fa-phone text-amber-200 ml-2 mr-1"></i> +91 98765 43210
+                    </p>
+                </div>
+
+                <!-- Action Buttons (Forms open in sleek 3D Modal, not open on page) -->
+                <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+                    <button type="button" data-open-modal="bookingModal" class="px-5 py-2.5 rounded-xl text-sm font-bold text-rose-700 bg-white border-b-4 border-rose-200 shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition flex items-center gap-2">
+                        <i class="fa-regular fa-calendar-check"></i> Book Now
+                    </button>
+                    <a href="https://wa.me/919876543210?text=Hello%20GlowAura%20Studio!%20I%20would%20like%20to%20inquire%20about%20makeup%20booking." target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-800/60 shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Contact Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. COMPACT FOOTER ==================== -->
+    <footer class="bg-slate-950 text-slate-300 pt-7 pb-5 border-t-4 border-rose-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4 pb-5 border-b border-slate-800">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-rose-600 to-amber-400 flex items-center justify-center text-white text-sm">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif text-lg font-bold text-white block leading-tight">GlowAura Studio</span>
+                        <span class="text-[11px] text-slate-400">5+ Years Exp. &bull; Certified Makeup Artist</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
+                    <a href="#home" class="hover:text-rose-400 transition">Home</a>
+                    <a href="#about" class="hover:text-rose-400 transition">About</a>
+                    <a href="#gallery" class="hover:text-rose-400 transition">Gallery</a>
+                    <a href="#reviews" class="hover:text-rose-400 transition">Reviews</a>
+                    <button type="button" data-open-modal="bookingModal" class="hover:text-rose-400 transition">Book Now</button>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-rose-600 text-white flex items-center justify-center text-sm transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-blue-600 text-white flex items-center justify-center text-sm transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-red-600 text-white flex items-center justify-center text-sm transition"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-emerald-500 text-white flex items-center justify-center text-sm transition"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-500">
+                <p>&copy; <span id="currentYear"></span> GlowAura Makeup Studio. All Rights Reserved.</p>
+                <p>Crafted with <i class="fa-solid fa-heart text-rose-500 mx-1"></i> for Beautiful Brides &amp; Glamour Lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== 3D BOOKING & CONTACT MODAL ==================== -->
+    <div id="bookingModal" class="app-modal fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-lg bg-white rounded-3xl p-6 sm:p-8 border border-rose-200 border-b-[8px] border-b-rose-300 shadow-2xl my-auto">
+            <button type="button" data-close-modal="bookingModal" aria-label="Close Booking Form" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-rose-50 hover:bg-rose-600 text-rose-700 hover:text-white flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <span class="inline-block px-3 py-1 rounded-full bg-rose-100 text-rose-700 text-xs font-bold uppercase tracking-wider mb-2">Quick Booking</span>
+            <h3 class="font-serif text-2xl font-bold text-slate-900">Book Your Makeup Date</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1 mb-5">Fill in your details and we will contact you shortly.</p>
+
+            <form id="bookingForm" class="space-y-3.5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div>
+                        <label for="bookName" class="block text-xs font-bold text-slate-700 mb-1">Full Name *</label>
+                        <input type="text" id="bookName" name="name" required placeholder="Your Name" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label for="bookPhone" class="block text-xs font-bold text-slate-700 mb-1">Phone / WhatsApp *</label>
+                        <input type="tel" id="bookPhone" name="phone" required placeholder="+91 98XXX XXXXX" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div>
+                        <label for="bookDate" class="block text-xs font-bold text-slate-700 mb-1">Event Date *</label>
+                        <input type="date" id="bookDate" name="eventDate" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label for="bookCategory" class="block text-xs font-bold text-slate-700 mb-1">Makeup Category *</label>
+                        <select id="bookCategory" name="category" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm bg-white">
+                            <option value="Bridal Makeup">Bridal Makeup (HD / Airbrush)</option>
+                            <option value="Reception Makeup">Reception Makeup</option>
+                            <option value="Party Makeup">Party / Engagement Makeup</option>
+                            <option value="Model Makeup">Model / Photoshoot Makeup</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="bookMessage" class="block text-xs font-bold text-slate-700 mb-1">Venue &amp; Notes</label>
+                    <textarea id="bookMessage" name="notes" rows="2" placeholder="Venue location or preferred look..." class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm resize-none"></textarea>
+                </div>
+
+                <button type="submit" id="bookingSubmitBtn" class="w-full py-3.5 rounded-xl font-bold text-white bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 border-b-4 border-rose-800/50 shadow-lg hover:-translate-y-0.5 transition text-sm sm:text-base">
+                    Confirm Booking Request <i class="fa-solid fa-paper-plane ml-1.5"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== 3D WRITE A REVIEW MODAL ==================== -->
+    <div id="reviewModal" class="app-modal fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-md bg-white rounded-3xl p-6 sm:p-8 border border-amber-200 border-b-[8px] border-b-amber-300 shadow-2xl my-auto">
+            <button type="button" data-close-modal="reviewModal" aria-label="Close Review Form" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-amber-50 hover:bg-amber-500 text-amber-700 hover:text-white flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-700 text-xs font-bold uppercase tracking-wider mb-2">Client Feedback</span>
+            <h3 class="font-serif text-2xl font-bold text-slate-900">Write a Review</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1 mb-4">Share your GlowAura makeup experience with us!</p>
+
+            <form id="reviewForm" class="space-y-3.5">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1.5">Your Rating</label>
+                    <div id="starSelector" class="flex items-center gap-1.5 text-2xl text-amber-400 cursor-pointer">
+                        <button type="button" data-star="1" class="star-btn p-1 hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+                        <button type="button" data-star="2" class="star-btn p-1 hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+                        <button type="button" data-star="3" class="star-btn p-1 hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+                        <button type="button" data-star="4" class="star-btn p-1 hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+                        <button type="button" data-star="5" class="star-btn p-1 hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+                    </div>
+                    <input type="hidden" id="reviewRatingInput" value="5">
+                </div>
+
+                <div>
+                    <label for="reviewerName" class="block text-xs font-bold text-slate-700 mb-1">Your Name *</label>
+                    <input type="text" id="reviewerName" required placeholder="e.g., Riya Chatterjee" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm">
+                </div>
+
+                <div>
+                    <label for="reviewService" class="block text-xs font-bold text-slate-700 mb-1">Makeup Service</label>
+                    <select id="reviewService" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm bg-white">
+                        <option value="Bridal Makeup">Bridal Makeup</option>
+                        <option value="Reception Look">Reception Look</option>
+                        <option value="Party Makeup">Party Makeup</option>
+                        <option value="Model Makeup">Model / Shoot Makeup</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="reviewText" class="block text-xs font-bold text-slate-700 mb-1">Your Feedback *</label>
+                    <textarea id="reviewText" rows="3" required placeholder="Tell us how you loved your look..." class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm resize-none"></textarea>
+                </div>
+
+                <button type="submit" id="reviewSubmitBtn" class="w-full py-3.5 rounded-xl font-bold text-white bg-gradient-to-r from-amber-500 via-rose-500 to-pink-600 border-b-4 border-rose-800/50 shadow-lg hover:-translate-y-0.5 transition text-sm">
+                    Submit Review <i class="fa-solid fa-star ml-1.5"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== LIGHTBOX MODAL (FULL-SCREEN IMAGE VIEWER) ==================== -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4">
+        <button id="closeLightboxBtn" aria-label="Close Preview" class="absolute top-5 right-5 w-12 h-12 rounded-full bg-white/15 hover:bg-rose-600 text-white flex items-center justify-center text-xl transition">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <button id="lightboxPrevBtn" aria-label="Previous Photo" class="absolute left-3 sm:left-6 w-12 h-12 rounded-full bg-white/15 hover:bg-rose-600 text-white flex items-center justify-center transition">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="max-w-4xl w-full flex flex-col items-center">
+            <img id="lightboxImg" src="" alt="Makeup Look Preview" class="max-h-[78vh] w-auto rounded-2xl shadow-2xl border border-white/15 object-contain">
+            <div class="mt-4 flex items-center gap-3 text-white">
+                <span id="lightboxBadge" class="px-3.5 py-1 rounded-full bg-rose-600 text-xs font-bold uppercase tracking-wider">Bridal</span>
+                <span id="lightboxCaption" class="text-sm font-medium text-rose-100">Bridal Look #1</span>
+            </div>
+        </div>
+
+        <button id="lightboxNextBtn" aria-label="Next Photo" class="absolute right-3 sm:right-6 w-12 h-12 rounded-full bg-white/15 hover:bg-rose-600 text-white flex items-center justify-center transition">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- ==================== CUSTOM TOAST NOTIFICATION ==================== -->
+    <div id="toastBox" class="fixed bottom-6 right-6 z-50 hidden max-w-sm bg-slate-900 text-white px-5 py-4 rounded-2xl shadow-2xl border border-rose-500/40 flex items-center gap-3 transition-all">
+        <div class="w-9 h-9 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-check"></i>
+        </div>
+        <div>
+            <h4 id="toastTitle" class="font-semibold text-sm">Success!</h4>
+            <p id="toastMessage" class="text-xs text-slate-300 mt-0.5">Action completed successfully.</p>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC & AUTO-SYNC GALLERY CONFIG ==================== -->
+    <script>
+        /* =========================================================================
+           ★★★ অটোমেটিক ফটো গ্যালারি কনফিগারেশন (ZERO-EDIT GITHUB AUTO-SYNC) ★★★
+           =========================================================================
+           আপনাকে আর কখনো সংখ্যা গুনতে বা HTML কোড এডিট করতে হবে না!
+           শুধু আপনার GitHub রিপোজিটরির "images" ফোল্ডারে ছবি আপলোড করুন এবং
+           ছবির নামের মধ্যে ক্যাটাগরির নাম রাখুন (যেকোনো নাম বা এক্সটেনশন):
+             - bridal-riya.jpg  / bridal-look.png   -> Bridal Makeup
+             - party-puja.jpg   / party-night.webp  -> Party Makeup
+             - reception-1.jpg  / reception-new.jpg -> Reception
+             - model-shoot.jpg  / model-glam.png    -> Model Makeup
+
+           যখনই আপনি GitHub-এ নতুন ছবি আপলোড করবেন, ওয়েবসাইটটি অটোমেটিক আপলোডের
+           সময় (Commit Time) দেখে সেই ছবিটিকে সবার উপরে (Top-এ) শো করাবে!
+           ========================================================================= */
+
+        const GALLERY_CONFIG = {
+            // GitHub Pages-এ হোস্ট করলে এগুলো অটো-ডিটেক্ট হবে।
+            // চাইলে নিজের GitHub ইউজারনেম ও রিপোজিটরির নাম নিচে লিখে দিতে পারেন:
+            GITHUB_USERNAME: "",  // উদাহরণ: "your-username" (খালি রাখলে অটো-ডিটেক্ট হবে)
+            GITHUB_REPO: "",      // উদাহরণ: "makeup-website" (খালি রাখলে অটো-ডিটেক্ট হবে)
+            GITHUB_BRANCH: "main",
+
+            // যে ফোল্ডারে ছবি আপলোড করবেন তার নাম:
+            FOLDER_PATH: "images",
+
+            // একসাথে প্রথমে কয়টি ছবি দেখাবে (বাকিগুলো Load More-এ দেখাবে):
+            INITIAL_VISIBLE: 8,
+
+            // প্রিভিউ / ডেমো মোডের জন্য ডিফল্ট ছবি (GitHub-এ আসল ছবি পেলে এগুলো অটোমেটিক সরে যাবে):
+            DEMO_COUNTS: {
+                bridal: 6,
+                party: 6,
+                reception: 4,
+                model: 4
+            }
+        };
+
+        /* =========================================================================
+           ★★★ থার্ড-পার্টি ডেটাবেজ / GOOGLE SHEETS লিংক কনফিগারেশন ★★★
+           =========================================================================
+           Google Sheets (Apps Script Web App URL) বা Formspree / SheetDB-র
+           লিংক এখানে বসিয়ে দিন। লিংক বসালেই বুকিং এবং রিভিউ ফর্মের সমস্ত ডেটা
+           অটোমেটিক্যালি আপনার Google Sheet বা ডেটাবেজে সেভ হয়ে যাবে!
+           ========================================================================= */
+        const DATABASE_CONFIG = {
+            // বুকিং ফর্মের ডেটা কালেক্ট করার লিংক (যেমন Google Apps Script Web App URL):
+            BOOKING_ENDPOINT: "", // উদাহরণ: "https://script.google.com/macros/s/YOUR_BOOKING_SCRIPT_ID/exec"
+
+            // রিভিউ ফর্মের ডেটা কালেক্ট করার লিংক:
+            REVIEW_ENDPOINT: ""   // উদাহরণ: "https://script.google.com/macros/s/YOUR_REVIEW_SCRIPT_ID/exec"
+        };
+
+        // ==================== HERO SLIDER CONFIGURATION ====================
+        const HERO_SLIDES = [
+            {
+                image: "images/hero-1.jpg",
+                fallback: "https://placehold.co/1600x900/831843/fde68a?text=Luxury+Bridal+Makeup",
+                title: 'Enhancing Your Natural <span class="bg-gradient-to-r from-rose-300 via-pink-200 to-amber-300 bg-clip-text text-transparent">Bridal Radiance</span>',
+                subtitle: "Flawless HD, Airbrush, Reception & Editorial transformations tailored to your unique skin tone and dream wedding look."
+            },
+            {
+                image: "images/hero-2.jpg",
+                fallback: "https://placehold.co/1600x900/701a75/fbcfe8?text=Glamorous+Party+%26+Reception+Looks",
+                title: 'Timeless Glamour For <span class="bg-gradient-to-r from-amber-300 via-rose-200 to-pink-300 bg-clip-text text-transparent">Every Celebration</span>',
+                subtitle: "Long-lasting, waterproof, and camera-ready party & reception looks crafted with 100% authentic luxury products."
+            },
+            {
+                image: "images/hero-3.jpg",
+                fallback: "https://placehold.co/1600x900/4c0519/fcd34d?text=Editorial+%26+Model+Artistry",
+                title: 'Editorial Precision &amp; <span class="bg-gradient-to-r from-pink-300 via-amber-200 to-rose-300 bg-clip-text text-transparent">Runway Artistry</span>',
+                subtitle: "High-fashion model shoots, portfolio styling, and creative makeup looks designed to stand out under studio lights."
+            }
+        ];
+
+        // ==================== CATEGORY METADATA ====================
+        const CATEGORY_META = {
+            bridal: {
+                label: "Bridal Makeup",
+                badgeClass: "bg-rose-600",
+                bgHex: "831843",
+                textHex: "fde68a"
+            },
+            party: {
+                label: "Party Makeup",
+                badgeClass: "bg-pink-600",
+                bgHex: "86198f",
+                textHex: "fbcfe8"
+            },
+            reception: {
+                label: "Reception",
+                badgeClass: "bg-amber-600",
+                bgHex: "78350f",
+                textHex: "fef08a"
+            },
+            model: {
+                label: "Model Makeup",
+                badgeClass: "bg-purple-600",
+                bgHex: "581c87",
+                textHex: "e9d5ff"
+            }
+        };
+
+        // ==================== DEFAULT CLIENT REVIEWS ====================
+        const DEFAULT_REVIEWS = [
+            {
+                name: "Sreya Banerjee",
+                service: "Bridal Makeup",
+                rating: 5,
+                text: "Ananya made me feel like an absolute queen on my wedding day! The airbrush base stayed flawless for over 14 hours even in Kolkata humidity.",
+                date: "2 weeks ago"
+            },
+            {
+                name: "Priyanka Dutta",
+                service: "Reception Look",
+                rating: 5,
+                text: "Loved the soft glam reception look! Everyone kept complimenting my eye makeup and hairstyle. Super punctual and hygienic studio.",
+                date: "1 month ago"
+            },
+            {
+                name: "Meghna Roy",
+                service: "Party Makeup",
+                rating: 5,
+                text: "Booked for my sister's sangeet and engagement. Natural, glowing finish without feeling cakey at all. Highly recommended!",
+                date: "1 month ago"
+            },
+            {
+                name: "Tanya Sen",
+                service: "Model Makeup",
+                rating: 5,
+                text: "Worked with GlowAura for a bridal jewellery campaign shoot. Every detail looked stunning on high-resolution camera.",
+                date: "2 months ago"
+            }
+        ];
+
+        // ==================== APPLICATION STATE ====================
+        let currentSlide = 0;
+        let slideTimer = null;
+        let activeCategory = "all";
+        let visibleCount = GALLERY_CONFIG.INITIAL_VISIBLE;
+        let allGalleryPhotos = [];
+        let currentFilteredPhotos = [];
+        let lightboxIndex = 0;
+        let reviewsData = [];
+
+        // ==================== INITIALIZATION ====================
+        document.addEventListener("DOMContentLoaded", () => {
+            const yearEl = document.getElementById("currentYear");
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            const repoInfo = detectGitHubRepo();
+            if (repoInfo) {
+                const artistImg = document.getElementById("artistPhoto");
+                if (artistImg) {
+                    artistImg.src = `${GALLERY_CONFIG.FOLDER_PATH}/artist.jpg`;
+                }
+            }
+
+            initNavigation();
+            initModals();
+            initHeroSlider();
+            initGallery();
+            initLightbox();
+            initReviews();
+            initBookingForm();
+        });
+
+        // ==================== MODAL CONTROLLER (BOOKING & REVIEW POPUPS) ====================
+        function initModals() {
+            document.querySelectorAll("[data-open-modal]").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const modalId = btn.getAttribute("data-open-modal");
+                    openAppModal(modalId);
+                });
+            });
+
+            document.querySelectorAll("[data-close-modal]").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const modalId = btn.getAttribute("data-close-modal");
+                    closeAppModal(modalId);
+                });
+            });
+
+            document.querySelectorAll(".app-modal").forEach(modal => {
+                modal.addEventListener("click", (e) => {
+                    if (e.target === modal) closeAppModal(modal.id);
+                });
+            });
+
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape") {
+                    document.querySelectorAll(".app-modal").forEach(m => closeAppModal(m.id));
+                }
+            });
+        }
+
+        function openAppModal(id) {
+            const modal = document.getElementById(id);
+            if (!modal) return;
+            modal.classList.remove("hidden");
+            document.body.classList.add("overflow-hidden");
+        }
+
+        function closeAppModal(id) {
+            const modal = document.getElementById(id);
+            if (!modal) return;
+            modal.classList.add("hidden");
+            document.body.classList.remove("overflow-hidden");
+        }
+
+        // ==================== THIRD-PARTY DATABASE / GOOGLE SHEETS SENDER ====================
+        async function sendToDatabase(endpointUrl, payloadObj) {
+            if (!endpointUrl || !endpointUrl.trim()) {
+                return { sent: false, reason: "no_endpoint" };
+            }
+
+            try {
+                // URLSearchParams / FormData ফরম্যাট Google Apps Script (e.parameter) এবং Formspree দুটোতেই কাজ করে
+                const formData = new FormData();
+                Object.entries(payloadObj).forEach(([key, value]) => {
+                    formData.append(key, value);
+                });
+
+                await fetch(endpointUrl.trim(), {
+                    method: "POST",
+                    mode: "no-cors",
+                    body: formData
+                });
+                return { sent: true };
+            } catch (error) {
+                console.error("Database submission error:", error);
+                return { sent: false, reason: "network_error" };
+            }
+        }
+
+        // ==================== 1. MOBILE NAVIGATION ====================
+        function initNavigation() {
+            const menuBtn = document.getElementById("mobileMenuBtn");
+            const mobileMenu = document.getElementById("mobileMenu");
+            const navLinks = document.querySelectorAll(".mobile-nav-link");
+
+            if (!menuBtn || !mobileMenu) return;
+
+            menuBtn.addEventListener("click", () => {
+                mobileMenu.classList.toggle("hidden");
+            });
+
+            navLinks.forEach(link => {
+                link.addEventListener("click", () => {
+                    mobileMenu.classList.add("hidden");
+                });
+            });
+        }
+
+        // ==================== 2. HERO BANNER SLIDESHOW ====================
+        function initHeroSlider() {
+            const slidesContainer = document.getElementById("heroSlidesContainer");
+            const dotsContainer = document.getElementById("heroDots");
+            const prevBtn = document.getElementById("prevSlideBtn");
+            const nextBtn = document.getElementById("nextSlideBtn");
+
+            if (!slidesContainer || !dotsContainer) return;
+
+            const isLiveGitHub = Boolean(detectGitHubRepo());
+            slidesContainer.innerHTML = HERO_SLIDES.map((slide, idx) => {
+                const imgSrc = isLiveGitHub ? slide.image : slide.fallback;
+                return `
+                    <div class="hero-slide absolute inset-0 transition-opacity duration-700 ${idx === 0 ? 'opacity-100 z-0' : 'opacity-0 pointer-events-none'}">
+                        <img src="${imgSrc}"
+                             onerror="this.onerror=null; this.src='${slide.fallback}';"
+                             alt="Makeup Artist Showcase ${idx + 1}"
+                             class="w-full h-full object-cover">
+                    </div>
+                `;
+            }).join("");
+
+            dotsContainer.innerHTML = HERO_SLIDES.map((_, idx) => `
+                <button type="button" data-slide="${idx}" aria-label="Go to slide ${idx + 1}"
+                        class="hero-dot h-2.5 rounded-full transition-all duration-300 ${idx === 0 ? 'w-8 bg-amber-400' : 'w-2.5 bg-white/50 hover:bg-white'}"></button>
+            `).join("");
+
+            const goToSlide = (index) => {
+                currentSlide = (index + HERO_SLIDES.length) % HERO_SLIDES.length;
+
+                document.querySelectorAll(".hero-slide").forEach((el, idx) => {
+                    el.classList.toggle("opacity-100", idx === currentSlide);
+                    el.classList.toggle("opacity-0", idx !== currentSlide);
+                    el.classList.toggle("pointer-events-none", idx !== currentSlide);
+                });
+
+                document.querySelectorAll(".hero-dot").forEach((dot, idx) => {
+                    dot.classList.toggle("w-8", idx === currentSlide);
+                    dot.classList.toggle("bg-amber-400", idx === currentSlide);
+                    dot.classList.toggle("w-2.5", idx !== currentSlide);
+                    dot.classList.toggle("bg-white/50", idx !== currentSlide);
+                });
+
+                const titleEl = document.getElementById("heroTitle");
+                const subtitleEl = document.getElementById("heroSubtitle");
+                if (titleEl) titleEl.innerHTML = HERO_SLIDES[currentSlide].title;
+                if (subtitleEl) subtitleEl.textContent = HERO_SLIDES[currentSlide].subtitle;
+            };
+
+            const restartTimer = () => {
+                clearInterval(slideTimer);
+                slideTimer = setInterval(() => goToSlide(currentSlide + 1), 4500);
+            };
+
+            dotsContainer.querySelectorAll(".hero-dot").forEach(dot => {
+                dot.addEventListener("click", () => {
+                    goToSlide(parseInt(dot.dataset.slide, 10));
+                    restartTimer();
+                });
+            });
+
+            prevBtn?.addEventListener("click", () => {
+                goToSlide(currentSlide - 1);
+                restartTimer();
+            });
+
+            nextBtn?.addEventListener("click", () => {
+                goToSlide(currentSlide + 1);
+                restartTimer();
+            });
+
+            restartTimer();
+        }
+
+        // ==================== 3. AUTO-SYNC GITHUB PHOTO GALLERY LOGIC ====================
+
+        // GitHub Pages URL বা কনফিগ থেকে ইউজারনেম ও রিপোজিটরি অটো-ডিটেক্ট করে
+        function detectGitHubRepo() {
+            const cfgUser = (GALLERY_CONFIG.GITHUB_USERNAME || "").trim();
+            const cfgRepo = (GALLERY_CONFIG.GITHUB_REPO || "").trim();
+            if (cfgUser && cfgRepo) {
+                return { owner: cfgUser, repo: cfgRepo };
+            }
+
+            const host = window.location.hostname || "";
+            if (host.endsWith(".github.io")) {
+                const owner = host.replace(".github.io", "");
+                const pathParts = window.location.pathname.split("/").filter(Boolean);
+                const repo = pathParts.length > 0 ? pathParts[0] : `${owner}.github.io`;
+                return { owner, repo };
+            }
+            return null;
+        }
+
+        // ফাইলের নাম দেখে অটোমেটিক ক্যাটাগরি শনাক্ত করে (যেকোনো নাম, নম্বর লাগবে না)
+        function detectCategoryFromFilename(fileName) {
+            const lower = fileName.toLowerCase();
+            // হিরো ব্যানার বা আর্টিস্টের প্রোফাইল ছবি গ্যালারি থেকে বাদ রাখবে
+            if (lower.startsWith("hero") || lower.startsWith("artist")) return null;
+
+            const categories = Object.keys(CATEGORY_META);
+            for (const cat of categories) {
+                if (lower.includes(cat)) return cat;
+            }
+            return null;
+        }
+
+        // ডেমো প্রিভিউ ফটো জেনারেটর (GitHub-এর বাইরে প্রিভিউ দেখার জন্য)
+        function buildDemoPhotos() {
+            const categories = Object.keys(CATEGORY_META);
+            const demoList = [];
+            let orderStamp = Date.now();
+
+            const maxCount = Math.max(...categories.map(c => Number(GALLERY_CONFIG.DEMO_COUNTS[c]) || 0), 0);
+            for (let offset = 0; offset < maxCount; offset++) {
+                categories.forEach(cat => {
+                    const total = Number(GALLERY_CONFIG.DEMO_COUNTS[cat]) || 0;
+                    const num = total - offset;
+                    if (num >= 1) {
+                        const meta = CATEGORY_META[cat];
+                        const fallbackSrc = `https://placehold.co/600x600/${meta.bgHex}/${meta.textHex}?text=${encodeURIComponent(meta.label + " #" + num)}`;
+                        demoList.push({
+                            category: cat,
+                            label: meta.label,
+                            badgeClass: meta.badgeClass,
+                            fileName: `${cat}-${num}.jpg`,
+                            src: fallbackSrc,
+                            fallbackSrc,
+                            caption: `${meta.label} Look #${num}`,
+                            uploadTime: orderStamp--
+                        });
+                    }
+                });
+            }
+            return demoList;
+        }
+
+        // GitHub API থেকে আসল ছবি এবং সর্বশেষ আপলোডের সময় (Commit Time) নিয়ে আসে
+        async function fetchGitHubGalleryPhotos() {
+            const repoInfo = detectGitHubRepo();
+            if (!repoInfo) return { photos: buildDemoPhotos(), isLive: false };
+
+            const { owner, repo } = repoInfo;
+            const folder = (GALLERY_CONFIG.FOLDER_PATH || "images").replace(/^\/+|\/+$/g, "");
+            const branch = GALLERY_CONFIG.GITHUB_BRANCH || "main";
+            const cacheKey = `glowaura_gh_gallery_${owner}_${repo}_${folder}`;
+
+            // ৫ মিনিটের জন্য ক্যাশ চেক (যাতে পেজ দ্রুত লোড হয় এবং API লিমিট ঠিক থাকে)
+            try {
+                const cachedRaw = sessionStorage.getItem(cacheKey);
+                if (cachedRaw) {
+                    const cached = JSON.parse(cachedRaw);
+                    if (Date.now() - cached.savedAt < 5 * 60 * 1000 && Array.isArray(cached.photos) && cached.photos.length > 0) {
+                        return { photos: cached.photos, isLive: true };
+                    }
+                }
+            } catch (e) { /* ignore storage errors */ }
+
+            try {
+                // ১. ফোল্ডারের সব ফাইলের তালিকা আনা
+                const contentsRes = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${folder}?ref=${branch}`);
+                if (!contentsRes.ok) throw new Error("Could not fetch folder contents");
+                const files = await contentsRes.json();
+
+                const imageExtRegex = /\.(jpe?g|png|webp|gif|avif)$/i;
+                const validFiles = (Array.isArray(files) ? files : []).filter(item => {
+                    return item.type === "file" && imageExtRegex.test(item.name) && detectCategoryFromFilename(item.name);
+                });
+
+                if (validFiles.length === 0) {
+                    return { photos: buildDemoPhotos(), isLive: false };
+                }
+
+                // ২. ফোল্ডারের সর্বশেষ কমিটগুলো এনে প্রতিটি ছবির আসল আপলোডের সময় বের করা
+                const fileUploadTimes = {};
+                try {
+                    const commitsRes = await fetch(`https://api.github.com/repos/${owner}/${repo}/commits?path=${encodeURIComponent(folder)}&sha=${encodeURIComponent(branch)}&per_page=10`);
+                    if (commitsRes.ok) {
+                        const commits = await commitsRes.json();
+                        const commitDetails = await Promise.all(
+                            (Array.isArray(commits) ? commits : []).map(c =>
+                                fetch(c.url).then(r => (r.ok ? r.json() : null)).catch(() => null)
+                            )
+                        );
+
+                        commitDetails.forEach(detail => {
+                            if (!detail || !Array.isArray(detail.files)) return;
+                            const commitDate = new Date(detail.commit?.committer?.date || detail.commit?.author?.date || 0).getTime();
+                            detail.files.forEach(f => {
+                                // সর্বশেষ (নতুনতম) আপলোড টাইমটি সংরক্ষণ করা হচ্ছে
+                                if (f.filename && (!fileUploadTimes[f.filename] || commitDate > fileUploadTimes[f.filename])) {
+                                    fileUploadTimes[f.filename] = commitDate;
+                                }
+                            });
+                        });
+                    }
+                } catch (commitErr) {
+                    console.warn("Commit history fetch skipped:", commitErr);
+                }
+
+                // ৩. প্রতিটি ছবির অবজেক্ট তৈরি ও নতুন আপলোড অনুযায়ী সাজানো (Newest Upload First!)
+                const livePhotos = validFiles.map(file => {
+                    const cat = detectCategoryFromFilename(file.name);
+                    const meta = CATEGORY_META[cat];
+                    const cleanTitle = file.name
+                        .replace(imageExtRegex, "")
+                        .replace(/[-_]+/g, " ")
+                        .replace(/\b\w/g, ch => ch.toUpperCase());
+
+                    return {
+                        category: cat,
+                        label: meta.label,
+                        badgeClass: meta.badgeClass,
+                        fileName: file.name,
+                        src: `${folder}/${encodeURIComponent(file.name)}`,
+                        fallbackSrc: file.download_url,
+                        caption: cleanTitle || meta.label,
+                        uploadTime: fileUploadTimes[file.path] || 0
+                    };
+                });
+
+                // সবার আগে সর্বশেষ আপলোড হওয়া ছবি (uploadTime বড় হলে উপরে)
+                livePhotos.sort((a, b) => {
+                    if (b.uploadTime !== a.uploadTime) return b.uploadTime - a.uploadTime;
+                    return b.fileName.localeCompare(a.fileName, undefined, { numeric: true, sensitivity: "base" });
+                });
+
+                try {
+                    sessionStorage.setItem(cacheKey, JSON.stringify({ savedAt: Date.now(), photos: livePhotos }));
+                } catch (e) { /* ignore storage quota */ }
+
+                return { photos: livePhotos, isLive: true };
+            } catch (err) {
+                console.warn("GitHub gallery sync fallback to demo:", err);
+                return { photos: buildDemoPhotos(), isLive: false };
+            }
+        }
+
+        function getFilteredPhotos(categoryFilter) {
+            if (categoryFilter === "all") return allGalleryPhotos;
+            return allGalleryPhotos.filter(photo => photo.category === categoryFilter);
+        }
+
+        async function initGallery() {
+            const loadMoreBtn = document.getElementById("loadMoreBtn");
+            const syncBadge = document.getElementById("gallerySyncBadge");
+
+            if (loadMoreBtn) {
+                loadMoreBtn.addEventListener("click", () => {
+                    visibleCount += 12;
+                    renderGalleryGrid();
+                });
+            }
+
+            const result = await fetchGitHubGalleryPhotos();
+            allGalleryPhotos = result.photos;
+
+            if (syncBadge) {
+                syncBadge.innerHTML = result.isLive
+                    ? '<i class="fa-solid fa-bolt text-amber-500"></i> Auto-Synced: Newest Uploads First'
+                    : '<i class="fa-solid fa-wand-magic-sparkles"></i> Auto-Sorted: Newest Uploads First';
+            }
+
+            renderGalleryTabs();
+            renderGalleryGrid();
+        }
+
+        function renderGalleryTabs() {
+            const tabsContainer = document.getElementById("galleryTabs");
+            if (!tabsContainer) return;
+
+            const tabs = [
+                { key: "all", label: "All Album", count: allGalleryPhotos.length },
+                ...Object.keys(CATEGORY_META).map(key => ({
+                    key,
+                    label: CATEGORY_META[key].label,
+                    count: allGalleryPhotos.filter(p => p.category === key).length
+                }))
+            ];
+
+            tabsContainer.innerHTML = tabs.map(tab => {
+                const isActive = activeCategory === tab.key;
+                return `
+                    <button data-cat="${tab.key}"
+                            class="gallery-tab-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition flex items-center gap-2 ${
+                                isActive
+                                    ? 'bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 text-white shadow-md shadow-rose-200'
+                                    : 'bg-white text-slate-700 border border-rose-100 hover:border-rose-300 hover:bg-rose-50'
+                            }">
+                        <span>${tab.label}</span>
+                        <span class="px-2 py-0.5 rounded-full text-xs ${isActive ? 'bg-white/25 text-white' : 'bg-rose-100 text-rose-700'}">${tab.count}</span>
+                    </button>
+                `;
+            }).join("");
+
+            document.querySelectorAll(".gallery-tab-btn").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    activeCategory = btn.dataset.cat;
+                    visibleCount = GALLERY_CONFIG.INITIAL_VISIBLE;
+                    renderGalleryTabs();
+                    renderGalleryGrid();
+                });
+            });
+        }
+
+        function renderGalleryGrid() {
+            const grid = document.getElementById("galleryGrid");
+            const statusText = document.getElementById("galleryStatusText");
+            const loadMoreWrapper = document.getElementById("loadMoreWrapper");
+
+            currentFilteredPhotos = getFilteredPhotos(activeCategory);
+            const photosToShow = currentFilteredPhotos.slice(0, visibleCount);
+
+            const catTitle = activeCategory === "all" ? "All Albums" : (CATEGORY_META[activeCategory]?.label || activeCategory);
+            statusText.textContent = `Showing ${photosToShow.length} of ${currentFilteredPhotos.length} photos in ${catTitle}`;
+
+            if (photosToShow.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-14 bg-white rounded-3xl border border-rose-100">
+                        <i class="fa-regular fa-images text-4xl text-rose-300 mb-3"></i>
+                        <p class="text-slate-600 font-medium">No photos added to this category yet.</p>
+                    </div>
+                `;
+                loadMoreWrapper.classList.add("hidden");
+                return;
+            }
+
+            grid.innerHTML = photosToShow.map((photo, idx) => `
+                <div data-index="${idx}" class="gallery-card group relative rounded-2xl overflow-hidden bg-white border border-rose-200 border-b-[4px] border-b-rose-300 shadow-[0_10px_18px_-8px_rgba(225,29,72,0.18)] hover:shadow-xl cursor-pointer transition-all duration-300 hover:-translate-y-1">
+                    <div class="aspect-square w-full overflow-hidden bg-rose-50">
+                        <img src="${photo.src}"
+                             onerror="this.onerror=null; this.src='${photo.fallbackSrc}';"
+                             alt="${escapeHtml(photo.caption)}"
+                             loading="lazy"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-3">
+                        <span class="self-start px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider text-white ${photo.badgeClass} mb-1">${escapeHtml(photo.label)}</span>
+                        <span class="text-white text-xs font-semibold">${escapeHtml(photo.caption)}</span>
+                    </div>
+                </div>
+            `).join("");
+
+            // Attach lightbox open click handlers to each card
+            grid.querySelectorAll(".gallery-card").forEach(card => {
+                card.addEventListener("click", () => {
+                    const idx = parseInt(card.dataset.index, 10);
+                    openLightbox(idx);
+                });
+            });
+
+            // Show or hide Load More button
+            if (currentFilteredPhotos.length > visibleCount) {
+                loadMoreWrapper.classList.remove("hidden");
+            } else {
+                loadMoreWrapper.classList.add("hidden");
+            }
+        }
+
+        // ==================== 4. LIGHTBOX VIEWER ====================
+        function initLightbox() {
+            const modal = document.getElementById("lightboxModal");
+            const closeBtn = document.getElementById("closeLightboxBtn");
+            const prevBtn = document.getElementById("lightboxPrevBtn");
+            const nextBtn = document.getElementById("lightboxNextBtn");
+
+            if (!modal) return;
+
+            closeBtn?.addEventListener("click", closeLightbox);
+            prevBtn?.addEventListener("click", () => stepLightbox(-1));
+            nextBtn?.addEventListener("click", () => stepLightbox(1));
+
+            modal.addEventListener("click", (e) => {
+                if (e.target === modal) closeLightbox();
+            });
+
+            document.addEventListener("keydown", (e) => {
+                if (modal.classList.contains("hidden")) return;
+                if (e.key === "Escape") closeLightbox();
+                if (e.key === "ArrowLeft") stepLightbox(-1);
+                if (e.key === "ArrowRight") stepLightbox(1);
+            });
+        }
+
+        function openLightbox(index) {
+            if (!currentFilteredPhotos.length) return;
+            lightboxIndex = index;
+            updateLightboxContent();
+            const modal = document.getElementById("lightboxModal");
+            modal.classList.remove("hidden");
+            document.body.classList.add("overflow-hidden");
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById("lightboxModal");
+            if (!modal) return;
+            modal.classList.add("hidden");
+            document.body.classList.remove("overflow-hidden");
+        }
+
+        function stepLightbox(direction) {
+            if (!currentFilteredPhotos.length) return;
+            lightboxIndex = (lightboxIndex + direction + currentFilteredPhotos.length) % currentFilteredPhotos.length;
+            updateLightboxContent();
+        }
+
+        function updateLightboxContent() {
+            const photo = currentFilteredPhotos[lightboxIndex];
+            if (!photo) return;
+
+            const imgEl = document.getElementById("lightboxImg");
+            const badgeEl = document.getElementById("lightboxBadge");
+            const captionEl = document.getElementById("lightboxCaption");
+
+            imgEl.onerror = () => { imgEl.onerror = null; imgEl.src = photo.fallbackSrc; };
+            imgEl.src = photo.src;
+            imgEl.alt = photo.caption;
+
+            badgeEl.textContent = photo.label;
+            badgeEl.className = `px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider text-white ${photo.badgeClass}`;
+            captionEl.textContent = photo.caption;
+        }
+
+        // ==================== 5. REVIEWS & RATINGS ====================
+        function initReviews() {
+            // Load saved reviews from localStorage, fallback to defaults
+            try {
+                const stored = localStorage.getItem("glowaura_reviews_v1");
+                reviewsData = stored ? JSON.parse(stored) : [...DEFAULT_REVIEWS];
+            } catch (err) {
+                reviewsData = [...DEFAULT_REVIEWS];
+            }
+
+            renderReviews();
+
+            // Interactive Star Rating Selector
+            const starBtns = document.querySelectorAll(".star-btn");
+            const ratingInput = document.getElementById("reviewRatingInput");
+
+            starBtns.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const val = parseInt(btn.dataset.star, 10);
+                    ratingInput.value = val;
+                    updateStarUI(val);
+                });
+            });
+
+            // Review Form Submission (Saves locally + sends to Google Sheets / DB endpoint)
+            const reviewForm = document.getElementById("reviewForm");
+            const reviewSubmitBtn = document.getElementById("reviewSubmitBtn");
+
+            if (reviewForm) {
+                reviewForm.addEventListener("submit", async (e) => {
+                    e.preventDefault();
+
+                    const name = document.getElementById("reviewerName").value.trim();
+                    const service = document.getElementById("reviewService").value;
+                    const text = document.getElementById("reviewText").value.trim();
+                    const rating = parseInt(ratingInput.value, 10) || 5;
+
+                    if (!name || !text) return;
+
+                    if (reviewSubmitBtn) {
+                        reviewSubmitBtn.disabled = true;
+                        reviewSubmitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-1.5"></i> Submitting...';
+                    }
+
+                    const newReview = {
+                        name,
+                        service,
+                        rating,
+                        text,
+                        date: "Just now",
+                        submittedAt: new Date().toISOString()
+                    };
+
+                    // Send to configured third-party database / Google Sheets
+                    await sendToDatabase(DATABASE_CONFIG.REVIEW_ENDPOINT, newReview);
+
+                    reviewsData.unshift(newReview);
+                    try {
+                        localStorage.setItem("glowaura_reviews_v1", JSON.stringify(reviewsData));
+                    } catch (err) {
+                        console.warn("Could not persist review to localStorage:", err);
+                    }
+
+                    renderReviews();
+                    reviewForm.reset();
+                    ratingInput.value = 5;
+                    updateStarUI(5);
+                    closeAppModal("reviewModal");
+
+                    if (reviewSubmitBtn) {
+                        reviewSubmitBtn.disabled = false;
+                        reviewSubmitBtn.innerHTML = 'Submit Review <i class="fa-solid fa-star ml-1.5"></i>';
+                    }
+
+                    showToast("Thank You!", "Your review has been published.");
+                });
+            }
+        }
+
+        function updateStarUI(selectedRating) {
+            document.querySelectorAll(".star-btn").forEach(btn => {
+                const val = parseInt(btn.dataset.star, 10);
+                btn.classList.toggle("text-amber-400", val <= selectedRating);
+                btn.classList.toggle("text-slate-300", val > selectedRating);
+            });
+        }
+
+        function renderReviews() {
+            const listEl = document.getElementById("reviewsList");
+            const avgEl = document.getElementById("avgRatingDisplay");
+            const countEl = document.getElementById("totalReviewsDisplay");
+
+            if (!listEl) return;
+
+            const total = reviewsData.length;
+            const avg = total > 0
+                ? (reviewsData.reduce((sum, r) => sum + (Number(r.rating) || 5), 0) / total).toFixed(1)
+                : "5.0";
+
+            if (avgEl) avgEl.textContent = avg;
+            if (countEl) countEl.textContent = `${total} verified review${total === 1 ? "" : "s"}`;
+
+            listEl.innerHTML = reviewsData.slice(0, 6).map(rev => {
+                const ratingNum = Math.min(5, Math.max(1, Number(rev.rating) || 5));
+                let stars = "";
+                for (let i = 1; i <= 5; i++) {
+                    stars += `<i class="fa-solid fa-star ${i <= ratingNum ? 'text-amber-400' : 'text-slate-200'}"></i>`;
+                }
+
+                return `
+                    <div class="bg-white p-4 rounded-2xl border border-rose-200 border-b-[4px] border-b-rose-300 shadow-[0_10px_20px_-8px_rgba(225,29,72,0.16)] hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <div class="text-xs flex gap-0.5">${stars}</div>
+                                <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-rose-50 text-rose-700">${escapeHtml(rev.service)}</span>
+                            </div>
+                            <p class="text-slate-600 text-xs sm:text-sm leading-snug italic">"${escapeHtml(rev.text)}"</p>
+                        </div>
+                        <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center gap-2.5">
+                            <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-rose-500 to-amber-400 text-white font-bold text-xs flex items-center justify-center">
+                                ${escapeHtml(rev.name.charAt(0).toUpperCase())}
+                            </div>
+                            <div>
+                                <div class="font-semibold text-xs text-slate-900">${escapeHtml(rev.name)}</div>
+                                <div class="text-[11px] text-slate-400">${escapeHtml(rev.date)}</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        // ==================== 6. BOOKING FORM HANDLER ====================
+        function initBookingForm() {
+            const bookingForm = document.getElementById("bookingForm");
+            const bookingSubmitBtn = document.getElementById("bookingSubmitBtn");
+            const dateInput = document.getElementById("bookDate");
+
+            // Prevent selecting past dates
+            if (dateInput) {
+                const today = new Date().toISOString().split("T")[0];
+                dateInput.min = today;
+            }
+
+            if (!bookingForm) return;
+
+            bookingForm.addEventListener("submit", async (e) => {
+                e.preventDefault();
+
+                const payload = {
+                    name: document.getElementById("bookName").value.trim(),
+                    phone: document.getElementById("bookPhone").value.trim(),
+                    eventDate: document.getElementById("bookDate").value,
+                    category: document.getElementById("bookCategory").value,
+                    notes: document.getElementById("bookMessage").value.trim(),
+                    submittedAt: new Date().toISOString()
+                };
+
+                if (!payload.name || !payload.phone || !payload.eventDate) return;
+
+                if (bookingSubmitBtn) {
+                    bookingSubmitBtn.disabled = true;
+                    bookingSubmitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-1.5"></i> Sending Request...';
+                }
+
+                // Send booking details to configured Google Sheets / third-party endpoint
+                await sendToDatabase(DATABASE_CONFIG.BOOKING_ENDPOINT, payload);
+
+                bookingForm.reset();
+                closeAppModal("bookingModal");
+
+                if (bookingSubmitBtn) {
+                    bookingSubmitBtn.disabled = false;
+                    bookingSubmitBtn.innerHTML = 'Confirm Booking Request <i class="fa-solid fa-paper-plane ml-1.5"></i>';
+                }
+
+                showToast("Booking Request Sent!", `Thank you, ${payload.name}. We will contact you shortly.`);
+            });
+        }
+
+        // ==================== 7. UTILITIES (TOAST & HTML ESCAPE) ====================
+        let toastTimer = null;
+        function showToast(title, message) {
+            const box = document.getElementById("toastBox");
+            const titleEl = document.getElementById("toastTitle");
+            const msgEl = document.getElementById("toastMessage");
+            if (!box || !titleEl || !msgEl) return;
+
+            titleEl.textContent = title;
+            msgEl.textContent = message;
+            box.classList.remove("hidden");
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                box.classList.add("hidden");
+            }, 4000);
+        }
+
+        function escapeHtml(str) {
+            return String(str ?? "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+        }
+    </script>
+</body>
+</html>
