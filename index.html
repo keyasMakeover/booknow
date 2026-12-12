@@ -339,7 +339,7 @@
                     <button type="button" data-open-modal="bookingModal" class="px-5 py-2.5 rounded-xl text-sm font-bold text-rose-700 bg-white border-b-4 border-rose-200 shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition flex items-center gap-2">
                         <i class="fa-regular fa-calendar-check"></i> Book Now
                     </button>
-                    <a href="https://wa.me/919876543210?text=Hello%20Keya's%20Makeover!%20I%20would%20like%20to%20inquire%20about%20makeup%20booking." target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-800/60 shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition flex items-center gap-2">
+                    <a href="https://wa.me/9100000000?text=Hello%20Keya's%20Makeover!%20I%20would%20like%20to%20inquire%20about%20makeup%20booking." target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-800/60 shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition flex items-center gap-2">
                         <i class="fa-brands fa-whatsapp text-base"></i> Contact Now
                     </a>
                 </div>
@@ -542,7 +542,7 @@
 
         const DRIVE_CONFIG = {
             // ১. আপনার Google Apps Script Web App URL এখানে পেস্ট করুন:
-            DRIVE_WEB_APP_URL: "", // উদাহরণ: "https://script.google.com/macros/s/AKfycbx.../exec"
+            DRIVE_WEB_APP_URL: "https://script.google.com/macros/s/AKfycbybNCz69BePT6uXD58-8v8nXDgNezHTlh7xyUYrObSpbfyquQcKVgn3MUz0pdXHpRs/exec", // উদাহরণ: "https://script.google.com/macros/s/AKfycbx.../exec"
 
             // ২. ঐচ্ছিক: যদি ড্রাইভ ফোল্ডারের বদলে সরাসরি লিংক দিতে চান তবে নিচে দিতে পারেন:
             BRAND_LOGO_DRIVE_LINK: "",
@@ -564,8 +564,8 @@
            ★★★ থার্ড-পার্টি ডেটাবেজ / GOOGLE SHEETS লিংক কনফিগারেশন ★★★
            ========================================================================= */
         const DATABASE_CONFIG = {
-            BOOKING_ENDPOINT: "", // বুকিং ও রিভিউ সেভ করার Google Apps Script Web App URL
-            REVIEW_ENDPOINT: ""   // উপরের একই Web App URL এখানেও পেস্ট করুন (লাইভ রিভিউ লোড ও সেভ হবে)
+            BOOKING_ENDPOINT: "https://script.google.com/macros/s/AKfycbybNCz69BePT6uXD58-8v8nXDgNezHTlh7xyUYrObSpbfyquQcKVgn3MUz0pdXHpRs/exec", // বুকিং ও রিভিউ সেভ করার Google Apps Script Web App URL
+            REVIEW_ENDPOINT: "https://script.google.com/macros/s/AKfycbybNCz69BePT6uXD58-8v8nXDgNezHTlh7xyUYrObSpbfyquQcKVgn3MUz0pdXHpRs/exec"   // উপরের একই Web App URL এখানেও পেস্ট করুন (লাইভ রিভিউ লোড ও সেভ হবে)
         };
 
         // ==================== HERO SLIDER CONFIGURATION ====================
@@ -954,7 +954,7 @@
 
         // Google Apps Script Web App থেকে শুধুমাত্র নির্ধারিত ফোল্ডারের ছবি ও আপলোড সময় আনে
         async function fetchGoogleDriveAllAssets() {
-            const webAppUrl = (DRIVE_CONFIG.DRIVE_WEB_APP_URL || "").trim();
+            const webAppUrl = (DRIVE_CONFIG.DRIVE_WEB_APP_URL || "https://script.google.com/macros/s/AKfycbybNCz69BePT6uXD58-8v8nXDgNezHTlh7xyUYrObSpbfyquQcKVgn3MUz0pdXHpRs/exec").trim();
             if (!webAppUrl) {
                 return { photos: buildDemoPhotos(), heroItems: [], logoItem: null, artistItem: null, isLive: false };
             }
@@ -1266,7 +1266,7 @@
             renderReviews();
 
             // ২. Google Sheet থেকে লাইভ রিভিউ ফেচ করা (যদি REVIEW_ENDPOINT সেট করা থাকে)
-            const reviewEndpoint = (DATABASE_CONFIG.REVIEW_ENDPOINT || "").trim();
+            const reviewEndpoint = (DATABASE_CONFIG.REVIEW_ENDPOINT || "https://script.google.com/macros/s/AKfycbybNCz69BePT6uXD58-8v8nXDgNezHTlh7xyUYrObSpbfyquQcKVgn3MUz0pdXHpRs/exec").trim();
             if (reviewEndpoint) {
                 try {
                     const res = await fetch(reviewEndpoint);
