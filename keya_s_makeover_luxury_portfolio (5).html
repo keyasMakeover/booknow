@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keya's Makeover | Luxury Bridal &amp; Party Makeup Artist</title>
+
+    <!-- Preconnect & Preload for Instant Image Loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://lh3.googleusercontent.com">
+    <link rel="preconnect" href="https://drive.google.com">
+    <link rel="preconnect" href="https://script.google.com">
+    <link rel="preload" as="image" href="photos/banner1.jpg">
+    <link rel="preload" as="image" href="photos/logo.jpg">
+    <link rel="preload" as="image" href="photos/artist.jpg">
+
+    <!-- Google Fonts: Inter for UI, Playfair Display & Great Vibes for stylish luxury brand typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- External Brand Config (নতুন আর্টিস্টের তথ্য এখান থেকে লোড হবে) -->
+    <script src="config.js"></script>
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                        script: ['Great Vibes', 'cursive'],
+                    },
+                    colors: {
+                        rosebrand: {
+                            50: '#fff1f5',
+                            100: '#ffe0ea',
+                            200: '#ffc2d6',
+                            500: '#ec4899',
+                            600: '#db2777',
+                            700: '#be185d',
+                            900: '#831843',
+                        },
+                        goldbrand: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gradient-to-b from-rose-50/70 via-white to-amber-50/40 text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- ==================== 1. TOP NAVIGATION BAR ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/85 backdrop-blur-md border-b border-rose-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                
+                <!-- Brand Logo Image & Stylish Typography Name -->
+                    <a href="#home" class="flex items-center gap-3 group">
+                    <div class="relative w-11 h-11 rounded-2xl bg-gradient-to-tr from-rose-600 via-pink-500 to-amber-400 p-0.5 shadow-md shadow-rose-200 group-hover:scale-105 transition-transform shrink-0">
+                        <div class="w-full h-full rounded-[14px] bg-white overflow-hidden flex items-center justify-center">
+                            <img id="brandLogoImg"
+                                 src="photos/logo.jpg"
+                                 alt="Brand Logo"
+                                 fetchpriority="high"
+                                 decoding="async"
+                                 class="w-full h-full object-cover hidden">
+                            <div id="brandLogoFallback" class="w-full h-full bg-gradient-to-br from-rose-600 via-pink-500 to-amber-500 flex items-center justify-center text-white relative">
+                                <span data-brand-monogram class="font-script text-2xl leading-none drop-shadow">K</span>
+                                <i class="fa-solid fa-sparkles text-[9px] text-amber-200 absolute top-1.5 right-1.5"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-col">
+                        <div class="flex items-baseline gap-1.5 leading-none">
+                            <span data-brand-first class="font-script text-2xl sm:text-3xl bg-gradient-to-r from-rose-700 via-pink-600 to-amber-600 bg-clip-text text-transparent pr-0.5">Keya's</span>
+                            <span data-brand-last class="font-serif italic text-base sm:text-lg font-bold tracking-wide text-slate-900">Makeover</span>
+                        </div>
+                        <span data-brand-tagline class="text-[9px] uppercase tracking-[0.22em] text-rose-500 font-bold mt-0.5">Luxury Bridal &amp; Glam Studio</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu Links -->
+                <nav class="hidden md:flex items-center gap-1 lg:gap-2">
+                    <a href="#home" class="px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-700 hover:text-rose-600 hover:bg-rose-50 transition">Home</a>
+                    <a href="#about" class="px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-700 hover:text-rose-600 hover:bg-rose-50 transition">About</a>
+                    <a href="#gallery" class="px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-700 hover:text-rose-600 hover:bg-rose-50 transition">Gallery</a>
+                    <a href="#reviews" class="px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-700 hover:text-rose-600 hover:bg-rose-50 transition">Reviews</a>
+                    <button type="button" data-open-modal="bookingModal" class="px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-700 hover:text-rose-600 hover:bg-rose-50 transition">Booking</button>
+                    <button type="button" data-open-modal="bookingModal" class="ml-1.5 px-4 py-2 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 border-b-4 border-rose-800/40 shadow-md shadow-rose-200 hover:-translate-y-0.5 active:translate-y-0 transition">
+                        Contact Now
+                    </button>
+                </nav>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button id="mobileMenuBtn" aria-label="Open Navigation Menu" class="md:hidden p-2.5 rounded-xl text-rose-700 bg-rose-50 hover:bg-rose-100 transition">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-rose-100 px-4 pt-2 pb-4 space-y-1.5 shadow-xl rounded-b-2xl">
+            <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-rose-50 hover:text-rose-600">Home</a>
+            <a href="#about" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-rose-50 hover:text-rose-600">About Artist</a>
+            <a href="#gallery" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-rose-50 hover:text-rose-600">Photo Gallery</a>
+            <a href="#reviews" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-rose-50 hover:text-rose-600">Reviews &amp; Ratings</a>
+            <button type="button" data-open-modal="bookingModal" class="mobile-nav-link w-full text-left block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-rose-50 hover:text-rose-600">Booking</button>
+            <button type="button" data-open-modal="bookingModal" class="mobile-nav-link w-full text-center mt-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-rose-600 to-amber-500 border-b-4 border-rose-800/40 shadow-md">Contact Now</button>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO BANNER SLIDESHOW ==================== -->
+    <section id="home" class="relative pt-16">
+        <div class="relative w-full aspect-[16/6] min-h-[190px] sm:min-h-[280px] lg:min-h-[360px] max-h-[450px] overflow-hidden bg-slate-900">
+            
+            <!-- Slides Container -->
+            <div id="heroSlidesContainer" class="relative w-full h-full"></div>
+
+            <!-- Rich Colorful Gradient Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/20 to-transparent z-10"></div>
+
+            <!-- Hero Overlay Content (Minimal & Clean so Banner Image Shines) -->
+            <div class="absolute inset-0 z-20 flex items-end pb-12 sm:pb-14">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                    <div class="max-w-md">
+                        <h1 id="heroTitle" class="font-serif text-xl sm:text-3xl font-bold text-white leading-tight mb-3 drop-shadow transition-opacity duration-500">
+                            Bridal <span class="bg-gradient-to-r from-rose-300 via-pink-200 to-amber-300 bg-clip-text text-transparent">Radiance</span>
+                        </h1>
+
+                        <p id="heroSubtitle" class="hidden"></p>
+
+                        <div class="flex flex-wrap items-center gap-2.5">
+                            <button type="button" data-open-modal="bookingModal" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-white bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 border-b-2 border-rose-900/50 shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition flex items-center gap-1.5">
+                                <i class="fa-regular fa-calendar-check"></i> Book Now
+                            </button>
+                            <a href="#gallery" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-white bg-white/15 backdrop-blur-md border border-white/30 hover:bg-white/25 hover:-translate-y-0.5 transition flex items-center gap-1.5">
+                                <i class="fa-regular fa-images"></i> Gallery
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Controls -->
+            <div class="absolute bottom-4 left-0 right-0 z-30 flex items-center justify-between max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div id="heroDots" class="flex items-center gap-2"></div>
+                <div class="flex items-center gap-2">
+                    <button id="prevSlideBtn" aria-label="Previous Slide" class="w-9 h-9 rounded-full bg-white/15 hover:bg-rose-600 text-white backdrop-blur-md border border-white/25 flex items-center justify-center text-sm transition">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button id="nextSlideBtn" aria-label="Next Slide" class="w-9 h-9 rounded-full bg-white/15 hover:bg-rose-600 text-white backdrop-blur-md border border-white/25 flex items-center justify-center text-sm transition">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. COMPACT ABOUT / BIO + ARTIST CARD ==================== -->
+    <section id="about" class="py-8 sm:py-10 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
+                
+                <!-- Luxury 3D Large Artist Portrait Card -->
+                <div class="md:col-span-5 flex flex-col">
+                    <div class="relative w-full h-full bg-gradient-to-b from-rose-100/70 via-white to-amber-50/80 p-3.5 sm:p-4 rounded-3xl border border-rose-200 border-b-[6px] border-b-rose-300 shadow-[0_20px_40px_-14px_rgba(225,29,72,0.28)] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                        
+                        <!-- Large Editorial Portrait Box with Overlay Name Badge -->
+                        <div class="relative w-full h-72 sm:h-80 rounded-2xl p-1 bg-gradient-to-tr from-amber-400 via-rose-500 to-purple-600 shadow-lg overflow-hidden group">
+                            <div class="relative w-full h-full rounded-[14px] overflow-hidden bg-rose-100">
+                                <img id="artistPhoto"
+                                     src="photos/artist.jpg"
+                                     onerror="this.onerror=null; this.src='https://placehold.co/600x750/831843/fde68a?text=Keya+Sk';"
+                                     alt="Keya Sk - Lead Makeup Artist"
+                                     fetchpriority="high"
+                                     decoding="async"
+                                     class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
+                                
+                                <!-- Soft Gradient Overlay at Bottom of Portrait -->
+                                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent"></div>
+
+                                <!-- Top Floating Badges -->
+                                <div class="absolute top-3 inset-x-3 flex items-center justify-between gap-2">
+                                    <span class="bg-slate-950/60 backdrop-blur-md text-amber-300 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full border border-white/20 shadow">
+                                        <i class="fa-solid fa-crown mr-1"></i> Lead Artist
+                                    </span>
+                                    <span class="bg-white/95 backdrop-blur-md text-rose-700 text-[10px] font-bold px-3 py-1 rounded-full shadow flex items-center gap-1">
+                                        <i class="fa-solid fa-certificate text-amber-500"></i> Certified
+                                    </span>
+                                </div>
+
+                                <!-- Bottom Name & Bold Studio Brand Overlay on Large Photo -->
+                                <div class="absolute bottom-3 inset-x-3 text-left flex items-end justify-between gap-2">
+                                    <div>
+                                        <span data-brand-full class="inline-block font-serif italic font-extrabold text-sm sm:text-base tracking-wide bg-gradient-to-r from-amber-300 via-yellow-200 to-rose-300 bg-clip-text text-transparent drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] mb-0.5">
+                                            Keya's Makeover
+                                        </span>
+                                        <h3 data-artist-name class="font-serif text-xl sm:text-2xl font-bold text-white leading-tight drop-shadow">Keya Sk</h3>
+                                        <p data-artist-title class="text-[11px] font-medium text-rose-200">Bridal &amp; Glam Makeup Artist</p>
+                                    </div>
+                                    <span data-brand-exp class="px-2.5 py-1 rounded-full bg-amber-400 text-slate-950 text-[10px] font-extrabold shadow">
+                                        5+ Yrs Exp.
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Quick Stats & Social Links -->
+                        <div class="mt-3.5 pt-3 border-t border-rose-200/70 flex items-center justify-between gap-3">
+                            <div class="flex items-center gap-2 text-xs text-slate-700 font-semibold">
+                                <span class="w-7 h-7 rounded-lg bg-amber-100 text-amber-600 flex items-center justify-center"><i class="fa-solid fa-star"></i></span>
+                                <span>5.0 Rating</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <a data-social="instagram" href="https://www.instagram.com/keyask41" target="_blank" rel="noopener" aria-label="Instagram" class="w-8 h-8 rounded-lg bg-gradient-to-tr from-amber-500 via-pink-500 to-purple-600 text-white flex items-center justify-center shadow hover:-translate-y-0.5 transition">
+                                    <i class="fa-brands fa-instagram text-sm"></i>
+                                </a>
+                                <a data-social="facebook" href="https://www.facebook.com/keya.sk13" target="_blank" rel="noopener" aria-label="Facebook" class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center shadow hover:-translate-y-0.5 transition">
+                                    <i class="fa-brands fa-facebook-f text-sm"></i>
+                                </a>
+                                <a href="#" data-open-modal="bookingModal" aria-label="WhatsApp" class="w-8 h-8 rounded-lg bg-emerald-500 text-white flex items-center justify-center shadow hover:-translate-y-0.5 transition">
+                                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Clean Bio & Book Appointment Card -->
+                <div class="md:col-span-7 flex flex-col justify-between gap-4">
+                    <div class="h-full bg-white p-6 sm:p-8 rounded-3xl border border-rose-200 border-b-[6px] border-b-rose-300 shadow-[0_14px_30px_-12px_rgba(225,29,72,0.16)] flex flex-col justify-center">
+                        <span class="self-start inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-100 text-rose-700 text-[11px] font-bold uppercase tracking-wider mb-3">
+                            <i class="fa-solid fa-sparkles"></i> Meet The Artist
+                        </span>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 leading-snug mb-3">
+                            প্রতিটি বিশেষ মুহূর্তে ফুটিয়ে তুলুন <span class="text-rose-600">চিরন্তন সৌন্দর্য</span>
+                        </h2>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            <strong data-brand-full class="text-rose-700">Keya's Makeover</strong> — <span data-brand-bio>প্রতিটি মুখের নিজস্ব একটি সৌন্দর্য আছে, আর আমার কাজ হলো সেই স্বাভাবিক সৌন্দর্যকে নিখুঁতভাবে ফুটিয়ে তোলা। একজন সার্টিফায়েড প্রফেশনাল মেকআপ আর্টিস্ট হিসেবে আমি ব্রাইডাল, রিসেপশন, পার্টি এবং আধুনিক HD ও Airbrush মেকআপ করে থাকি। ত্বকের ধরন বুঝে দীর্ঘস্থায়ী ও প্রাকৃতিক গ্লো দেওয়াই আমার মূল লক্ষ্য।</span>
+                        </p>
+
+                        <div class="mt-6 flex flex-wrap items-center gap-3">
+                            <button type="button" data-open-modal="bookingModal" class="px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 border-b-4 border-rose-800/40 shadow-md hover:-translate-y-0.5 transition flex items-center gap-2">
+                                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. SMART GOOGLE DRIVE DYNAMIC PHOTO GALLERY ==================== -->
+    <section id="gallery" class="py-8 sm:py-10 bg-gradient-to-b from-white via-rose-50/60 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Gallery Header -->
+            <div class="text-center max-w-2xl mx-auto mb-5">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-pink-600 bg-pink-100 px-3.5 py-1 rounded-full">Portfolio Showcase</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-2">Our Signature Makeup Gallery</h2>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div id="galleryTabs" class="flex flex-wrap items-center justify-center gap-2 mb-5"></div>
+
+            <!-- Active Category Info Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3.5 px-1 text-xs text-slate-500">
+                <div id="galleryStatusText" class="font-medium text-slate-700">Loading latest photos...</div>
+                <div id="gallerySyncBadge" class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-rose-600 bg-rose-50 px-2.5 py-1 rounded-full border border-rose-200">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i> Auto-Sorted: Newest Uploads First
+                </div>
+            </div>
+
+            <!-- Gallery Grid Container -->
+            <div id="galleryGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4"></div>
+
+            <!-- Load More Button -->
+            <div id="loadMoreWrapper" class="text-center mt-6 hidden">
+                <button id="loadMoreBtn" class="px-6 py-2.5 rounded-full text-sm font-semibold text-rose-700 bg-white border border-rose-200 border-b-4 border-b-rose-300 hover:bg-rose-600 hover:text-white hover:border-rose-700 shadow transition">
+                    Load More Photos <i class="fa-solid fa-chevron-down ml-1.5"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. COMPACT REVIEWS & RATINGS SECTION ==================== -->
+    <section id="reviews" class="py-8 sm:py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-widest text-amber-600 bg-amber-100 px-3.5 py-1 rounded-full">Client Love</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-2">Reviews &amp; Ratings</h2>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3">
+                    <div class="flex items-center gap-3 bg-white px-4 py-2 rounded-xl border border-amber-200 border-b-4 border-b-amber-300 shadow-sm">
+                        <div id="avgRatingDisplay" class="font-serif text-2xl font-bold text-slate-900">5.0</div>
+                        <div>
+                            <div class="text-amber-400 text-[11px] flex gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <div id="totalReviewsDisplay" class="text-[11px] text-slate-500 font-medium">1 verified review</div>
+                        </div>
+                    </div>
+
+                    <button type="button" data-open-modal="reviewModal" class="px-5 py-2.5 rounded-xl font-semibold text-white bg-gradient-to-r from-amber-500 via-rose-500 to-pink-600 border-b-4 border-rose-800/50 shadow-md hover:-translate-y-0.5 active:translate-y-0 transition flex items-center gap-2 text-xs sm:text-sm">
+                        <i class="fa-solid fa-pen-to-square"></i> Write a Review
+                    </button>
+                </div>
+            </div>
+
+            <div id="reviewsList" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. COMPACT 3D BOOK NOW & CONTACT CTA BOX ==================== -->
+    <section id="booking" class="py-7 sm:py-8">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-rose-700 via-pink-600 to-amber-500 rounded-2xl p-5 sm:p-6 text-white border border-rose-300/40 border-b-[6px] border-b-rose-900 shadow-[0_16px_30px_-12px_rgba(225,29,72,0.45)] flex flex-col md:flex-row items-center justify-between gap-5 text-center md:text-left">
+                <div>
+                    <span class="inline-block px-3 py-0.5 rounded-full bg-white/20 text-[10px] font-bold uppercase tracking-wider mb-1.5">Ready To Glow?</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold leading-tight">Book Your Makeup Slot Today</h2>
+                    <p class="text-rose-100 mt-1 text-xs sm:text-sm">
+                        <i class="fa-solid fa-location-dot text-amber-200 mr-1"></i> <span data-brand-address>Kadambgachi, Barasat, Kol-125</span> &bull; <i class="fa-solid fa-phone text-amber-200 ml-2 mr-1"></i> <span data-brand-phone>62**7****5</span>
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+                    <button type="button" data-open-modal="bookingModal" class="px-5 py-2.5 rounded-xl text-sm font-bold text-rose-700 bg-white border-b-4 border-rose-200 shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition flex items-center gap-2">
+                        <i class="fa-regular fa-calendar-check"></i> Book Now
+                    </button>
+                    <a href="#" data-open-modal="bookingModal" class="px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-800/60 shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Contact Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. COMPACT FOOTER ==================== -->
+    <footer class="bg-slate-950 text-slate-300 pt-7 pb-5 border-t-4 border-rose-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4 pb-5 border-b border-slate-800">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-rose-600 to-amber-400 p-0.5 flex items-center justify-center text-white overflow-hidden">
+                        <img id="footerLogoImg" src="photos/logo.jpg" alt="Brand Logo" class="w-full h-full object-cover rounded-[10px] hidden">
+                        <span data-brand-monogram id="footerLogoFallback" class="font-script text-2xl leading-none">K</span>
+                    </div>
+                    <div>
+                        <div class="flex items-baseline gap-1.5 leading-none">
+                            <span data-brand-first class="font-script text-2xl text-rose-300">Keya's</span>
+                            <span data-brand-last class="font-serif italic text-base font-bold text-white">Makeover</span>
+                        </div>
+                        <span class="text-[11px] text-slate-400 block mt-0.5"><span data-brand-exp>5+ Years Exp.</span> &bull; Certified Makeup Artist</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
+                    <a href="#home" class="hover:text-rose-400 transition">Home</a>
+                    <a href="#about" class="hover:text-rose-400 transition">About</a>
+                    <a href="#gallery" class="hover:text-rose-400 transition">Gallery</a>
+                    <a href="#reviews" class="hover:text-rose-400 transition">Reviews</a>
+                    <button type="button" data-open-modal="bookingModal" class="hover:text-rose-400 transition">Book Now</button>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <a data-social="instagram" href="https://www.instagram.com/keyask41" target="_blank" rel="noopener" aria-label="Instagram" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-rose-600 text-white flex items-center justify-center text-sm transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a data-social="facebook" href="https://www.facebook.com/keya.sk13" target="_blank" rel="noopener" aria-label="Facebook" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-blue-600 text-white flex items-center justify-center text-sm transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" data-open-modal="bookingModal" aria-label="WhatsApp" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-emerald-500 text-white flex items-center justify-center text-sm transition"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-500">
+                <p>&copy; <span id="currentYear"></span> <span data-brand-full>Keya's Makeover</span>. All Rights Reserved.</p>
+                <p>Crafted with <i class="fa-solid fa-heart text-rose-500 mx-1"></i> for Beautiful Brides &amp; Glamour Lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== 3D BOOKING & CONTACT MODAL ==================== -->
+    <div id="bookingModal" class="app-modal fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-lg bg-white rounded-3xl p-6 sm:p-8 border border-rose-200 border-b-[8px] border-b-rose-300 shadow-2xl my-auto">
+            <button type="button" data-close-modal="bookingModal" aria-label="Close Booking Form" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-rose-50 hover:bg-rose-600 text-rose-700 hover:text-white flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <span class="inline-block px-3 py-1 rounded-full bg-rose-100 text-rose-700 text-xs font-bold uppercase tracking-wider mb-2">Quick Booking</span>
+            <h3 class="font-serif text-2xl font-bold text-slate-900">Book Your Makeup Date</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1 mb-5">Fill in your details and we will contact you shortly.</p>
+
+            <form id="bookingForm" class="space-y-3.5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div>
+                        <label for="bookName" class="block text-xs font-bold text-slate-700 mb-1">Full Name *</label>
+                        <input type="text" id="bookName" name="name" required placeholder="Your Name" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label for="bookPhone" class="block text-xs font-bold text-slate-700 mb-1">Phone / WhatsApp *</label>
+                        <input type="tel" id="bookPhone" name="phone" required placeholder="+91 98XXX XXXXX" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div>
+                        <label for="bookDate" class="block text-xs font-bold text-slate-700 mb-1">Event Date *</label>
+                        <input type="date" id="bookDate" name="eventDate" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label for="bookCategory" class="block text-xs font-bold text-slate-700 mb-1">Makeup Category *</label>
+                        <select id="bookCategory" name="category" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm bg-white">
+                            <option value="Bridal Makeup">Bridal Makeup (HD / Airbrush)</option>
+                            <option value="Reception Makeup">Reception Makeup</option>
+                            <option value="Party Makeup">Party / Engagement Makeup</option>
+                            <option value="Model Makeup">Model / Photoshoot Makeup</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="bookMessage" class="block text-xs font-bold text-slate-700 mb-1">Venue &amp; Notes</label>
+                    <textarea id="bookMessage" name="notes" rows="2" placeholder="Venue location or preferred look..." class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm resize-none"></textarea>
+                </div>
+
+                <button type="submit" id="bookingSubmitBtn" class="w-full py-3.5 rounded-xl font-bold text-white bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 border-b-4 border-rose-800/50 shadow-lg hover:-translate-y-0.5 transition text-sm sm:text-base">
+                    Confirm Booking Request <i class="fa-solid fa-paper-plane ml-1.5"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== 3D WRITE A REVIEW MODAL ==================== -->
+    <div id="reviewModal" class="app-modal fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-md bg-white rounded-3xl p-6 sm:p-8 border border-amber-200 border-b-[8px] border-b-amber-300 shadow-2xl my-auto">
+            <button type="button" data-close-modal="reviewModal" aria-label="Close Review Form" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-amber-50 hover:bg-amber-500 text-amber-700 hover:text-white flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-700 text-xs font-bold uppercase tracking-wider mb-2">Client Feedback</span>
+            <h3 class="font-serif text-2xl font-bold text-slate-900">Write a Review</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1 mb-4">Share your <span data-brand-full>Keya's Makeover</span> experience with us!</p>
+
+            <form id="reviewForm" class="space-y-3.5">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1.5">Your Rating</label>
+                    <div id="starSelector" class="flex items-center gap-1.5 text-2xl text-amber-400 cursor-pointer">
+                        <button type="button" data-star="1" class="star-btn p-1 hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+                        <button type="button" data-star="2" class="star-btn p-1 hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+                        <button type="button" data-star="3" class="star-btn p-1 hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+                        <button type="button" data-star="4" class="star-btn p-1 hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+                        <button type="button" data-star="5" class="star-btn p-1 hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+                    </div>
+                    <input type="hidden" id="reviewRatingInput" value="5">
+                </div>
+
+                <div>
+                    <label for="reviewerName" class="block text-xs font-bold text-slate-700 mb-1">Your Name *</label>
+                    <input type="text" id="reviewerName" required placeholder="e.g., Riya Chatterjee" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm">
+                </div>
+
+                <div>
+                    <label for="reviewService" class="block text-xs font-bold text-slate-700 mb-1">Makeup Service</label>
+                    <select id="reviewService" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm bg-white">
+                        <option value="Bridal Makeup">Bridal Makeup</option>
+                        <option value="Reception Look">Reception Look</option>
+                        <option value="Party Makeup">Party Makeup</option>
+                        <option value="Model Makeup">Model / Shoot Makeup</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="reviewText" class="block text-xs font-bold text-slate-700 mb-1">Your Feedback *</label>
+                    <textarea id="reviewText" rows="3" required placeholder="Tell us how you loved your look..." class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none text-sm resize-none"></textarea>
+                </div>
+
+                <button type="submit" id="reviewSubmitBtn" class="w-full py-3.5 rounded-xl font-bold text-white bg-gradient-to-r from-amber-500 via-rose-500 to-pink-600 border-b-4 border-rose-800/50 shadow-lg hover:-translate-y-0.5 transition text-sm">
+                    Submit Review <i class="fa-solid fa-star ml-1.5"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== LIGHTBOX MODAL ==================== -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4">
+        <button id="closeLightboxBtn" aria-label="Close Preview" class="absolute top-5 right-5 w-12 h-12 rounded-full bg-white/15 hover:bg-rose-600 text-white flex items-center justify-center text-xl transition">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <button id="lightboxPrevBtn" aria-label="Previous Photo" class="absolute left-3 sm:left-6 w-12 h-12 rounded-full bg-white/15 hover:bg-rose-600 text-white flex items-center justify-center transition">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="max-w-4xl w-full flex flex-col items-center">
+            <img id="lightboxImg" src="" alt="Makeup Look Preview" class="max-h-[78vh] w-auto rounded-2xl shadow-2xl border border-white/15 object-contain">
+            <div class="mt-4 flex items-center gap-3 text-white">
+                <span id="lightboxBadge" class="px-3.5 py-1 rounded-full bg-rose-600 text-xs font-bold uppercase tracking-wider">Bridal</span>
+                <span id="lightboxCaption" class="text-sm font-medium text-rose-100">Bridal Look #1</span>
+            </div>
+        </div>
+
+        <button id="lightboxNextBtn" aria-label="Next Photo" class="absolute right-3 sm:right-6 w-12 h-12 rounded-full bg-white/15 hover:bg-rose-600 text-white flex items-center justify-center transition">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- ==================== CUSTOM TOAST NOTIFICATION ==================== -->
+    <div id="toastBox" class="fixed bottom-6 right-6 z-50 hidden max-w-sm bg-slate-900 text-white px-5 py-4 rounded-2xl shadow-2xl border border-rose-500/40 flex items-center gap-3 transition-all">
+        <div class="w-9 h-9 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-check"></i>
+        </div>
+        <div>
+            <h4 id="toastTitle" class="font-semibold text-sm">Success!</h4>
+            <p id="toastMessage" class="text-xs text-slate-300 mt-0.5">Action completed successfully.</p>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        /* =========================================================================
+           ★★★ config.js থেকে অটোমেটিক আর্টিস্টের তথ্য লোড হচ্ছে ★★★
+           ========================================================================= */
+        const BRAND_CONFIG = window.BRAND_CONFIG || {
+            brandFirst: "Keya's",
+            brandLast: "Makeover",
+            tagline: "Luxury Bridal & Glam Studio",
+            artistName: "Keya Sk",
+            artistTitle: "Bridal & Glam Makeup Artist",
+            experience: "5+ Yrs Exp.",
+            phoneDisplay: "62**7****5",
+            address: "Kadambgachi, Barasat, Kol-125",
+            instagramUrl: "https://www.instagram.com/keyask41",
+            facebookUrl: "https://www.facebook.com/keya.sk13",
+            bioText: "প্রতিটি মুখের নিজস্ব একটি সৌন্দর্য আছে, আর আমার কাজ হলো সেই স্বাভাবিক সৌন্দর্যকে নিখুঁতভাবে ফুটিয়ে তোলা। একজন সার্টিফায়েড প্রফেশনাল মেকআপ আর্টিস্ট হিসেবে আমি ব্রাইডাল, রিসেপশন, পার্টি এবং আধুনিক HD ও Airbrush মেকআপ করে থাকি। ত্বকের ধরন বুঝে দীর্ঘস্থায়ী ও প্রাকৃতিক গ্লো দেওয়াই আমার মূল লক্ষ্য।",
+            appsScriptUrl: "https://script.google.com/macros/s/AKfycbybNCz69BePT6uXD58-8v8nXDgNezHTlh7xyUYrObSpbfyquQcKVgn3MUz0pdXHpRs/exec"
+        };
+
+        const FULL_BRAND_NAME = `${BRAND_CONFIG.brandFirst} ${BRAND_CONFIG.brandLast}`.trim();
+        const APPS_SCRIPT_URL = BRAND_CONFIG.appsScriptUrl;
+
+        const DRIVE_CONFIG = {
+            DRIVE_WEB_APP_URL: APPS_SCRIPT_URL,
+            BRAND_LOGO_DRIVE_LINK: "",
+            ARTIST_PHOTO_DRIVE_LINK: "",
+            LOCAL_LOGO_FILE: "photos/logo.jpg",
+            LOCAL_ARTIST_FILE: "photos/artist.jpg",
+            INITIAL_VISIBLE: 8,
+            DEMO_COUNTS: {
+                bridal: 6,
+                party: 6,
+                reception: 4,
+                model: 4
+            }
+        };
+
+        const DATABASE_CONFIG = {
+            BOOKING_ENDPOINT: APPS_SCRIPT_URL,
+            REVIEW_ENDPOINT: APPS_SCRIPT_URL
+        };
+
+        const HERO_SLIDES = [
+            {
+                localFile: "photos/banner1.jpg",
+                driveLink: "",
+                fallback: "https://placehold.co/1600x900/831843/fde68a?text=Keya%27s+Makeover+%7C+Bridal+Radiance",
+                title: 'Bridal <span class="bg-gradient-to-r from-rose-300 via-pink-200 to-amber-300 bg-clip-text text-transparent">Radiance</span>',
+                subtitle: ""
+            },
+            {
+                localFile: "photos/banner2.jpg",
+                driveLink: "",
+                fallback: "photos/banner1.jpg",
+                title: 'Timeless <span class="bg-gradient-to-r from-amber-300 via-rose-200 to-pink-300 bg-clip-text text-transparent">Glamour</span>',
+                subtitle: ""
+            },
+            {
+                localFile: "photos/banner3.jpg",
+                driveLink: "",
+                fallback: "photos/banner1.jpg",
+                title: 'Editorial <span class="bg-gradient-to-r from-pink-300 via-amber-200 to-rose-300 bg-clip-text text-transparent">Artistry</span>',
+                subtitle: ""
+            }
+        ];
+
+        const CATEGORY_META = {
+            bridal: { label: "Bridal Makeup", badgeClass: "bg-rose-600", bgHex: "831843", textHex: "fde68a" },
+            party: { label: "Party Makeup", badgeClass: "bg-pink-600", bgHex: "86198f", textHex: "fbcfe8" },
+            reception: { label: "Reception", badgeClass: "bg-amber-600", bgHex: "78350f", textHex: "fef08a" },
+            model: { label: "Model Makeup", badgeClass: "bg-purple-600", bgHex: "581c87", textHex: "e9d5ff" }
+        };
+
+        const DEFAULT_REVIEWS = [
+            {
+                name: "Tanya Sen",
+                service: "Model Makeup",
+                rating: 5,
+                text: "Worked with Keya's Makeover for a bridal jewellery campaign shoot. Every detail looked stunning on high-resolution camera.",
+                date: "2 months ago"
+            }
+        ];
+
+        let currentSlide = 0;
+        let slideTimer = null;
+        let activeCategory = "all";
+        let visibleCount = DRIVE_CONFIG.INITIAL_VISIBLE;
+        let allGalleryPhotos = [];
+        let currentFilteredPhotos = [];
+        let lightboxIndex = 0;
+        let reviewsData = [];
+
+        function extractDriveFileId(input) {
+            if (!input) return "";
+            const str = String(input).trim();
+            const fileMatch = str.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
+            if (fileMatch) return fileMatch[1];
+            const idMatch = str.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+            if (idMatch) return idMatch[1];
+            if (/^[a-zA-Z0-9_-]{20,}$/.test(str)) return str;
+            return "";
+        }
+
+        function getDriveImageUrls(idOrLink, size = 450) {
+            const fileId = extractDriveFileId(idOrLink);
+            if (!fileId) return { primary: "", fallback: "", backup: "" };
+            return {
+                primary: `https://lh3.googleusercontent.com/d/${fileId}=w${size}`,
+                fallback: `https://drive.google.com/thumbnail?id=${fileId}&sz=w${size}`,
+                backup: `https://drive.google.com/uc?export=view&id=${fileId}`
+            };
+        }
+
+        function handleSafeImageError(imgEl, fallback1, fallback2) {
+            if (!imgEl) return;
+            const stage = Number(imgEl.dataset.errStage || 0);
+            if (stage === 0 && fallback1 && imgEl.src !== fallback1) {
+                imgEl.dataset.errStage = "1";
+                imgEl.src = fallback1;
+            } else if (stage <= 1 && fallback2 && imgEl.src !== fallback2) {
+                imgEl.dataset.errStage = "2";
+                imgEl.src = fallback2;
+            } else {
+                imgEl.onerror = null;
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            applyBrandConfig();
+
+            const yearEl = document.getElementById("currentYear");
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            if (DRIVE_CONFIG.BRAND_LOGO_DRIVE_LINK) {
+                applyBrandLogo(DRIVE_CONFIG.BRAND_LOGO_DRIVE_LINK);
+            } else if (DRIVE_CONFIG.LOCAL_LOGO_FILE) {
+                applyBrandLogo(DRIVE_CONFIG.LOCAL_LOGO_FILE, true);
+            }
+
+            if (DRIVE_CONFIG.ARTIST_PHOTO_DRIVE_LINK) {
+                applyArtistPhoto(DRIVE_CONFIG.ARTIST_PHOTO_DRIVE_LINK);
+            } else if (DRIVE_CONFIG.LOCAL_ARTIST_FILE) {
+                applyArtistPhoto(DRIVE_CONFIG.LOCAL_ARTIST_FILE, true);
+            }
+
+            initNavigation();
+            initModals();
+            initHeroSlider();
+            initReviews();
+            initDriveAutoSync();
+            initLightbox();
+            initBookingForm();
+        });
+
+        function applyBrandConfig() {
+            const monogram = (BRAND_CONFIG.brandFirst || "K").trim().charAt(0).toUpperCase();
+            document.title = `${FULL_BRAND_NAME} | ${BRAND_CONFIG.artistTitle}`;
+
+            document.querySelectorAll("[data-brand-first]").forEach(el => el.textContent = BRAND_CONFIG.brandFirst);
+            document.querySelectorAll("[data-brand-last]").forEach(el => el.textContent = BRAND_CONFIG.brandLast);
+            document.querySelectorAll("[data-brand-full]").forEach(el => el.textContent = FULL_BRAND_NAME);
+            document.querySelectorAll("[data-brand-monogram]").forEach(el => el.textContent = monogram);
+            document.querySelectorAll("[data-brand-tagline]").forEach(el => el.textContent = BRAND_CONFIG.tagline);
+            document.querySelectorAll("[data-artist-name]").forEach(el => el.textContent = BRAND_CONFIG.artistName);
+            document.querySelectorAll("[data-artist-title]").forEach(el => el.textContent = BRAND_CONFIG.artistTitle);
+            document.querySelectorAll("[data-brand-exp]").forEach(el => el.textContent = BRAND_CONFIG.experience);
+            document.querySelectorAll("[data-brand-phone]").forEach(el => el.textContent = BRAND_CONFIG.phoneDisplay);
+            document.querySelectorAll("[data-brand-address]").forEach(el => el.textContent = BRAND_CONFIG.address);
+            document.querySelectorAll("[data-brand-bio]").forEach(el => el.textContent = BRAND_CONFIG.bioText);
+
+            document.querySelectorAll('[data-social="instagram"]').forEach(el => el.href = BRAND_CONFIG.instagramUrl || "#");
+            document.querySelectorAll('[data-social="facebook"]').forEach(el => el.href = BRAND_CONFIG.facebookUrl || "#");
+        }
+
+        function applyArtistPhoto(linkOrId, isLocalFile = false) {
+            const artistImg = document.getElementById("artistPhoto");
+            if (!artistImg || !linkOrId) return;
+            const defaultPlaceholder = "https://placehold.co/500x500/831843/fde68a?text=Keya+Sk";
+            const artistUrls = isLocalFile
+                ? { primary: linkOrId, fallback: defaultPlaceholder, backup: "" }
+                : getDriveImageUrls(linkOrId, 600);
+            if (!artistUrls.primary) return;
+
+            artistImg.dataset.errStage = "0";
+            artistImg.src = artistUrls.primary;
+            artistImg.onerror = () => handleSafeImageError(artistImg, artistUrls.fallback, defaultPlaceholder);
+        }
+
+        function applyBrandLogo(linkOrPath, isLocalFallback = false) {
+            const logoUrls = isLocalFallback
+                ? { primary: linkOrPath, fallback: "", backup: "" }
+                : getDriveImageUrls(linkOrPath, 400);
+            if (!logoUrls.primary) return;
+
+            ["brandLogoImg", "footerLogoImg"].forEach((imgId, i) => {
+                const fbId = i === 0 ? "brandLogoFallback" : "footerLogoFallback";
+                const imgEl = document.getElementById(imgId);
+                const fbEl = document.getElementById(fbId);
+                if (!imgEl || !fbEl) return;
+
+                imgEl.dataset.errStage = "0";
+                imgEl.src = logoUrls.primary;
+                imgEl.onerror = () => handleSafeImageError(imgEl, logoUrls.fallback, logoUrls.backup);
+                imgEl.onload = () => {
+                    imgEl.classList.remove("hidden");
+                    fbEl.classList.add("hidden");
+                };
+            });
+        }
+
+        function initNavigation() {
+            const menuBtn = document.getElementById("mobileMenuBtn");
+            const mobileMenu = document.getElementById("mobileMenu");
+            const navLinks = document.querySelectorAll(".mobile-nav-link");
+            if (!menuBtn || !mobileMenu) return;
+
+            menuBtn.addEventListener("click", () => mobileMenu.classList.toggle("hidden"));
+            navLinks.forEach(link => link.addEventListener("click", () => mobileMenu.classList.add("hidden")));
+        }
+
+        function openAppModal(id) {
+            const modal = document.getElementById(id);
+            if (!modal) return;
+            modal.classList.remove("hidden");
+            document.body.classList.add("overflow-hidden");
+        }
+
+        function closeAppModal(id) {
+            const modal = document.getElementById(id);
+            if (!modal) return;
+            modal.classList.add("hidden");
+            document.body.classList.remove("overflow-hidden");
+        }
+
+        async function sendToDatabase(endpointUrl, payloadObj) {
+            if (!endpointUrl || !endpointUrl.trim()) {
+                return { sent: false, reason: "no_endpoint" };
+            }
+            try {
+                const formData = new FormData();
+                Object.entries(payloadObj).forEach(([key, value]) => formData.append(key, value));
+                await fetch(endpointUrl.trim(), {
+                    method: "POST",
+                    mode: "no-cors",
+                    body: formData
+                });
+                return { sent: true };
+            } catch (error) {
+                console.error("Database submission error:", error);
+                return { sent: false, reason: "network_error" };
+            }
+        }
+
+        let activeHeroSlides = [...HERO_SLIDES];
+
+        function initHeroSlider(customSlides = null) {
+            const slidesContainer = document.getElementById("heroSlidesContainer");
+            const dotsContainer = document.getElementById("heroDots");
+            const prevBtn = document.getElementById("prevSlideBtn");
+            const nextBtn = document.getElementById("nextSlideBtn");
+            if (!slidesContainer || !dotsContainer) return;
+
+            if (Array.isArray(customSlides) && customSlides.length > 0) {
+                activeHeroSlides = customSlides;
+                currentSlide = 0;
+            }
+
+            slidesContainer.innerHTML = activeHeroSlides.map((slide, idx) => {
+                const driveUrls = getDriveImageUrls(slide.driveLink, 1400);
+                const primarySrc = slide.localFile || driveUrls.primary || slide.fallback;
+                const fb1 = slide.localFile ? (driveUrls.primary || slide.fallback) : (driveUrls.fallback || slide.fallback);
+                const fb2 = slide.fallback;
+                return `
+                    <div class="hero-slide absolute inset-0 transition-opacity duration-700 ${idx === 0 ? 'opacity-100 z-0' : 'opacity-0 pointer-events-none'} bg-slate-950 flex items-center justify-center">
+                        <!-- পেছনের হালকা ব্লার ব্যাকগ্রাউন্ড (যাতে কোনো ফাঁকা জায়গা খারাপ না দেখায়) -->
+                        <img src="${primarySrc}"
+                             onerror="handleSafeImageError(this, '${fb1}', '${fb2}');"
+                             alt=""
+                             aria-hidden="true"
+                             class="absolute inset-0 w-full h-full object-cover object-center blur-xl opacity-40 scale-110 pointer-events-none">
+                        <!-- মূল ব্যানার ছবি (একটুও না কেটে ১০০% পুরোটা দেখাবে) -->
+                        <img src="${primarySrc}"
+                             onerror="handleSafeImageError(this, '${fb1}', '${fb2}');"
+                             alt="${FULL_BRAND_NAME} Showcase ${idx + 1}"
+                             ${idx === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}
+                             decoding="async"
+                             class="relative z-10 w-full h-full object-contain object-center">
+                    </div>
+                `;
+            }).join("");
+
+            dotsContainer.innerHTML = activeHeroSlides.map((_, idx) => `
+                <button type="button" data-slide="${idx}" aria-label="Go to slide ${idx + 1}"
+                        class="hero-dot h-2.5 rounded-full transition-all duration-300 ${idx === 0 ? 'w-8 bg-amber-400' : 'w-2.5 bg-white/50 hover:bg-white'}"></button>
+            `).join("");
+
+            const goToSlide = (index) => {
+                currentSlide = (index + activeHeroSlides.length) % activeHeroSlides.length;
+
+                document.querySelectorAll(".hero-slide").forEach((el, idx) => {
+                    el.classList.toggle("opacity-100", idx === currentSlide);
+                    el.classList.toggle("opacity-0", idx !== currentSlide);
+                    el.classList.toggle("pointer-events-none", idx !== currentSlide);
+                });
+
+                document.querySelectorAll(".hero-dot").forEach((dot, idx) => {
+                    dot.classList.toggle("w-8", idx === currentSlide);
+                    dot.classList.toggle("bg-amber-400", idx === currentSlide);
+                    dot.classList.toggle("w-2.5", idx !== currentSlide);
+                    dot.classList.toggle("bg-white/50", idx !== currentSlide);
+                });
+
+                const titleEl = document.getElementById("heroTitle");
+                if (titleEl) titleEl.innerHTML = activeHeroSlides[currentSlide].title;
+            };
+
+            const restartTimer = () => {
+                clearInterval(slideTimer);
+                slideTimer = setInterval(() => goToSlide(currentSlide + 1), 4500);
+            };
+
+            dotsContainer.querySelectorAll(".hero-dot").forEach(dot => {
+                dot.addEventListener("click", () => {
+                    goToSlide(parseInt(dot.dataset.slide, 10));
+                    restartTimer();
+                });
+            });
+
+            if (prevBtn && !prevBtn.dataset.bound) {
+                prevBtn.dataset.bound = "1";
+                prevBtn.addEventListener("click", () => {
+                    goToSlide(currentSlide - 1);
+                    restartTimer();
+                });
+            }
+
+            if (nextBtn && !nextBtn.dataset.bound) {
+                nextBtn.dataset.bound = "1";
+                nextBtn.addEventListener("click", () => {
+                    goToSlide(currentSlide + 1);
+                    restartTimer();
+                });
+            }
+
+            goToSlide(0);
+            restartTimer();
+        }
+
+        function normalizeFolderRole(folderOrName) {
+            const lower = String(folderOrName || "").toLowerCase();
+            if (lower.includes("hero") || lower.includes("banner")) return "hero";
+            if (lower.includes("logo")) return "logo";
+            if (lower.includes("artist") || lower.includes("profile")) return "artist";
+            if (lower.includes("bridal")) return "bridal";
+            if (lower.includes("party")) return "party";
+            if (lower.includes("reception")) return "reception";
+            if (lower.includes("model")) return "model";
+            return null;
+        }
+
+        function buildDemoPhotos() {
+            const categories = Object.keys(CATEGORY_META);
+            const demoList = [];
+            let orderStamp = Date.now();
+            const maxCount = Math.max(...categories.map(c => Number(DRIVE_CONFIG.DEMO_COUNTS[c]) || 0), 0);
+
+            for (let offset = 0; offset < maxCount; offset++) {
+                categories.forEach(cat => {
+                    const total = Number(DRIVE_CONFIG.DEMO_COUNTS[cat]) || 0;
+                    const num = total - offset;
+                    if (num >= 1) {
+                        const meta = CATEGORY_META[cat];
+                        const fallbackSrc = `https://placehold.co/600x600/${meta.bgHex}/${meta.textHex}?text=${encodeURIComponent(meta.label + " #" + num)}`;
+                        demoList.push({
+                            category: cat,
+                            label: meta.label,
+                            badgeClass: meta.badgeClass,
+                            fileName: `${cat}-${num}.jpg`,
+                            src: fallbackSrc,
+                            fallbackSrc,
+                            backupSrc: fallbackSrc,
+                            lightboxSrc: fallbackSrc,
+                            lightboxFallback: fallbackSrc,
+                            caption: `${meta.label} Look #${num}`,
+                            uploadTime: orderStamp--,
+                            isLatestInCategory: offset === 0
+                        });
+                    }
+                });
+            }
+            return demoList;
+        }
+
+        function preloadTopImages(photos) {
+            if (!Array.isArray(photos)) return;
+            photos.slice(0, 4).forEach(p => {
+                if (!p || !p.src) return;
+                const img = new Image();
+                img.src = p.src;
+            });
+        }
+
+        function parseDriveResponsePayload(data) {
+            const rawItems = Array.isArray(data?.photos) ? data.photos : [];
+            const galleryList = [];
+            const heroItems = [];
+            const logoItems = [];
+            const artistItems = [];
+
+            rawItems.forEach(item => {
+                if (!item || !item.id) return;
+                const role = normalizeFolderRole(item.category || item.folder || item.name);
+                if (!role) return;
+                const updatedTime = Number(item.updatedTime || item.createdTime || 0);
+
+                if (role === "hero") { heroItems.push({ id: item.id, updatedTime }); return; }
+                if (role === "logo") { logoItems.push({ id: item.id, updatedTime }); return; }
+                if (role === "artist") { artistItems.push({ id: item.id, updatedTime }); return; }
+
+                const meta = CATEGORY_META[role];
+                const thumbUrls = getDriveImageUrls(item.id, 450);
+                const fullUrls = getDriveImageUrls(item.id, 1400);
+                const cleanTitle = String(item.name || meta.label)
+                    .replace(/\.(jpe?g|png|webp|gif|avif)$/i, "")
+                    .replace(/[-_]+/g, " ")
+                    .replace(/\b\w/g, ch => ch.toUpperCase());
+
+                galleryList.push({
+                    category: role,
+                    label: meta.label,
+                    badgeClass: meta.badgeClass,
+                    fileName: item.name || item.id,
+                    src: thumbUrls.primary,
+                    fallbackSrc: thumbUrls.fallback,
+                    backupSrc: thumbUrls.backup,
+                    lightboxSrc: fullUrls.primary,
+                    lightboxFallback: fullUrls.fallback,
+                    caption: cleanTitle || meta.label,
+                    uploadTime: updatedTime
+                });
+            });
+
+            galleryList.sort((a, b) => b.uploadTime - a.uploadTime);
+            heroItems.sort((a, b) => b.uploadTime - a.uploadTime);
+            logoItems.sort((a, b) => b.uploadTime - a.uploadTime);
+            artistItems.sort((a, b) => b.uploadTime - a.uploadTime);
+
+            const seenCategories = new Set();
+            galleryList.forEach(photo => {
+                if (!seenCategories.has(photo.category)) {
+                    photo.isLatestInCategory = true;
+                    seenCategories.add(photo.category);
+                } else {
+                    photo.isLatestInCategory = false;
+                }
+            });
+
+            return {
+                photos: galleryList.length > 0 ? galleryList : buildDemoPhotos(),
+                heroItems,
+                logoItem: logoItems[0] || null,
+                artistItem: artistItems[0] || null,
+                liveReviews: Array.isArray(data?.reviews) ? data.reviews : [],
+                isLive: true
+            };
+        }
+
+        function initModals() {
+            document.querySelectorAll("[data-open-modal]").forEach(btn => {
+                btn.addEventListener("click", () => openAppModal(btn.getAttribute("data-open-modal")));
+            });
+
+            document.querySelectorAll("[data-close-modal]").forEach(btn => {
+                btn.addEventListener("click", () => closeAppModal(btn.getAttribute("data-close-modal")));
+            });
+
+            document.querySelectorAll(".app-modal").forEach(modal => {
+                modal.addEventListener("click", (e) => {
+                    if (e.target === modal) closeAppModal(modal.id);
+                });
+            });
+
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape") {
+                    document.querySelectorAll(".app-modal").forEach(m => closeAppModal(m.id));
+                }
+            });
+        }
+
+        function renderSkeletonCards(count = 8) {
+            const grid = document.getElementById("galleryGrid");
+            if (!grid) return;
+            grid.innerHTML = Array.from({ length: count }).map(() => `
+                <div class="rounded-2xl overflow-hidden bg-white border border-rose-100 shadow-sm animate-pulse">
+                    <div class="aspect-square w-full bg-gradient-to-br from-rose-100 via-pink-50 to-amber-50"></div>
+                </div>
+            `).join("");
+        }
+
+        function applySyncedDriveResult(result) {
+            allGalleryPhotos = result.photos;
+            preloadTopImages(allGalleryPhotos);
+
+            if (result.logoItem && !DRIVE_CONFIG.BRAND_LOGO_DRIVE_LINK) {
+                applyBrandLogo(result.logoItem.id);
+            }
+
+            if (result.artistItem && !DRIVE_CONFIG.ARTIST_PHOTO_DRIVE_LINK) {
+                applyArtistPhoto(result.artistItem.id);
+            }
+
+            if (result.heroItems && result.heroItems.length > 0) {
+                const driveHeroSlides = result.heroItems.map((hItem, idx) => {
+                    const textTemplate = HERO_SLIDES[idx % HERO_SLIDES.length];
+                    return {
+                        localFile: textTemplate.localFile,
+                        driveLink: hItem.id,
+                        fallback: textTemplate.fallback,
+                        title: textTemplate.title,
+                        subtitle: textTemplate.subtitle
+                    };
+                });
+                const combinedSlides = [
+                    HERO_SLIDES[0],
+                    ...driveHeroSlides
+                ];
+                initHeroSlider(combinedSlides);
+            }
+
+            if (Array.isArray(result.liveReviews) && result.liveReviews.length > 0) {
+                reviewsData = [...result.liveReviews, ...DEFAULT_REVIEWS];
+                renderReviews();
+            }
+
+            const syncBadge = document.getElementById("gallerySyncBadge");
+            if (syncBadge) {
+                syncBadge.innerHTML = result.isLive
+                    ? '<i class="fa-brands fa-google-drive text-emerald-600"></i> Google Drive Synced: Latest On Top'
+                    : '<i class="fa-solid fa-wand-magic-sparkles"></i> Auto-Sorted: Newest Uploads First';
+            }
+
+            renderGalleryTabs();
+            renderGalleryGrid();
+        }
+
+        async function initDriveAutoSync() {
+            const loadMoreBtn = document.getElementById("loadMoreBtn");
+            if (loadMoreBtn) {
+                loadMoreBtn.addEventListener("click", () => {
+                    visibleCount += 12;
+                    renderGalleryGrid();
+                });
+            }
+
+            const webAppUrl = (DRIVE_CONFIG.DRIVE_WEB_APP_URL || "").trim();
+            const CACHE_KEY = "keyas_drive_fast_cache_v2";
+            let hasCachedRender = false;
+
+            try {
+                const cachedRaw = localStorage.getItem(CACHE_KEY);
+                if (cachedRaw) {
+                    const parsedCache = JSON.parse(cachedRaw);
+                    if (parsedCache && Array.isArray(parsedCache.photos) && parsedCache.photos.length > 0) {
+                        applySyncedDriveResult(parseDriveResponsePayload(parsedCache));
+                        hasCachedRender = true;
+                    }
+                }
+            } catch (e) { /* ignore storage error */ }
+
+            if (!hasCachedRender) {
+                renderSkeletonCards(DRIVE_CONFIG.INITIAL_VISIBLE);
+            }
+
+            if (!webAppUrl) {
+                if (!hasCachedRender) {
+                    applySyncedDriveResult({ photos: buildDemoPhotos(), heroItems: [], logoItem: null, artistItem: null, liveReviews: [], isLive: false });
+                }
+                return;
+            }
+
+            try {
+                const res = await fetch(webAppUrl, { cache: "no-store" });
+                if (!res.ok) throw new Error("Network response error");
+                const freshData = await res.json();
+                const parsedFresh = parseDriveResponsePayload(freshData);
+                applySyncedDriveResult(parsedFresh);
+
+                try {
+                    localStorage.setItem(CACHE_KEY, JSON.stringify(freshData));
+                } catch (e) { /* ignore quota error */ }
+            } catch (err) {
+                console.warn("Google Drive background sync skipped:", err);
+                if (!hasCachedRender) {
+                    applySyncedDriveResult({ photos: buildDemoPhotos(), heroItems: [], logoItem: null, artistItem: null, liveReviews: [], isLive: false });
+                }
+            }
+        }
+
+        function renderGalleryTabs() {
+            const tabsContainer = document.getElementById("galleryTabs");
+            if (!tabsContainer) return;
+
+            const tabs = [
+                { key: "all", label: "All Album", count: allGalleryPhotos.length },
+                ...Object.keys(CATEGORY_META).map(key => ({
+                    key,
+                    label: CATEGORY_META[key].label,
+                    count: allGalleryPhotos.filter(p => p.category === key).length
+                }))
+            ];
+
+            tabsContainer.innerHTML = tabs.map(tab => {
+                const isActive = activeCategory === tab.key;
+                return `
+                    <button data-cat="${tab.key}"
+                            class="gallery-tab-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition flex items-center gap-2 ${
+                                isActive
+                                    ? 'bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 text-white shadow-md shadow-rose-200'
+                                    : 'bg-white text-slate-700 border border-rose-100 hover:border-rose-300 hover:bg-rose-50'
+                            }">
+                        <span>${tab.label}</span>
+                        <span class="px-2 py-0.5 rounded-full text-xs ${isActive ? 'bg-white/25 text-white' : 'bg-rose-100 text-rose-700'}">${tab.count}</span>
+                    </button>
+                `;
+            }).join("");
+
+            document.querySelectorAll(".gallery-tab-btn").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    activeCategory = btn.dataset.cat;
+                    visibleCount = DRIVE_CONFIG.INITIAL_VISIBLE;
+                    renderGalleryTabs();
+                    renderGalleryGrid();
+                });
+            });
+        }
+
+        function renderGalleryGrid() {
+            const grid = document.getElementById("galleryGrid");
+            const statusText = document.getElementById("galleryStatusText");
+            const loadMoreWrapper = document.getElementById("loadMoreWrapper");
+
+            currentFilteredPhotos = activeCategory === "all"
+                ? allGalleryPhotos
+                : allGalleryPhotos.filter(photo => photo.category === activeCategory);
+
+            const photosToShow = currentFilteredPhotos.slice(0, visibleCount);
+            const catTitle = activeCategory === "all" ? "All Albums" : (CATEGORY_META[activeCategory]?.label || activeCategory);
+            statusText.textContent = `Showing ${photosToShow.length} of ${currentFilteredPhotos.length} photos in ${catTitle}`;
+
+            if (photosToShow.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-14 bg-white rounded-3xl border border-rose-100">
+                        <i class="fa-regular fa-images text-4xl text-rose-300 mb-3"></i>
+                        <p class="text-slate-600 font-medium">No photos added to this category yet.</p>
+                    </div>
+                `;
+                loadMoreWrapper.classList.add("hidden");
+                return;
+            }
+
+            grid.innerHTML = photosToShow.map((photo, idx) => `
+                <div data-index="${idx}" class="gallery-card group relative rounded-2xl overflow-hidden bg-white border border-rose-200 border-b-[4px] border-b-rose-300 shadow-[0_10px_18px_-8px_rgba(225,29,72,0.18)] hover:shadow-xl cursor-pointer transition-all duration-300 hover:-translate-y-1">
+                    ${photo.isLatestInCategory || idx === 0 ? `
+                        <span class="absolute top-2.5 left-2.5 z-10 px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px] font-extrabold uppercase tracking-wider shadow">
+                            <i class="fa-solid fa-sparkles mr-0.5"></i> Latest
+                        </span>
+                    ` : ""}
+                    <div class="aspect-square w-full overflow-hidden bg-rose-50">
+                        <img src="${photo.src}"
+                             onerror="handleSafeImageError(this, '${photo.fallbackSrc}', '${photo.backupSrc || photo.fallbackSrc}');"
+                             alt="${escapeHtml(photo.caption)}"
+                             ${idx < 4 ? 'fetchpriority="high"' : 'loading="lazy"'}
+                             decoding="async"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-3">
+                        <span class="self-start px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider text-white ${photo.badgeClass} mb-1">${escapeHtml(photo.label)}</span>
+                        <span class="text-white text-xs font-semibold">${escapeHtml(photo.caption)}</span>
+                    </div>
+                </div>
+            `).join("");
+
+            grid.querySelectorAll(".gallery-card").forEach(card => {
+                card.addEventListener("click", () => {
+                    const idx = parseInt(card.dataset.index, 10);
+                    openLightbox(idx);
+                });
+            });
+
+            if (currentFilteredPhotos.length > visibleCount) {
+                loadMoreWrapper.classList.remove("hidden");
+            } else {
+                loadMoreWrapper.classList.add("hidden");
+            }
+        }
+
+        function initLightbox() {
+            const modal = document.getElementById("lightboxModal");
+            const closeBtn = document.getElementById("closeLightboxBtn");
+            const prevBtn = document.getElementById("lightboxPrevBtn");
+            const nextBtn = document.getElementById("lightboxNextBtn");
+
+            if (!modal) return;
+
+            closeBtn?.addEventListener("click", closeLightbox);
+            prevBtn?.addEventListener("click", () => stepLightbox(-1));
+            nextBtn?.addEventListener("click", () => stepLightbox(1));
+
+            modal.addEventListener("click", (e) => {
+                if (e.target === modal) closeLightbox();
+            });
+
+            document.addEventListener("keydown", (e) => {
+                if (modal.classList.contains("hidden")) return;
+                if (e.key === "Escape") closeLightbox();
+                if (e.key === "ArrowLeft") stepLightbox(-1);
+                if (e.key === "ArrowRight") stepLightbox(1);
+            });
+        }
+
+        function openLightbox(index) {
+            if (!currentFilteredPhotos.length) return;
+            lightboxIndex = index;
+            updateLightboxContent();
+            const modal = document.getElementById("lightboxModal");
+            modal.classList.remove("hidden");
+            document.body.classList.add("overflow-hidden");
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById("lightboxModal");
+            if (!modal) return;
+            modal.classList.add("hidden");
+            document.body.classList.remove("overflow-hidden");
+        }
+
+        function stepLightbox(direction) {
+            if (!currentFilteredPhotos.length) return;
+            lightboxIndex = (lightboxIndex + direction + currentFilteredPhotos.length) % currentFilteredPhotos.length;
+            updateLightboxContent();
+        }
+
+        function updateLightboxContent() {
+            const photo = currentFilteredPhotos[lightboxIndex];
+            if (!photo) return;
+
+            const imgEl = document.getElementById("lightboxImg");
+            const badgeEl = document.getElementById("lightboxBadge");
+            const captionEl = document.getElementById("lightboxCaption");
+
+            imgEl.dataset.errStage = "0";
+            imgEl.onerror = () => handleSafeImageError(imgEl, photo.lightboxFallback || photo.fallbackSrc, photo.src);
+            imgEl.src = photo.lightboxSrc || photo.src;
+            imgEl.alt = photo.caption;
+
+            badgeEl.textContent = photo.label;
+            badgeEl.className = `px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider text-white ${photo.badgeClass}`;
+            captionEl.textContent = photo.caption;
+        }
+
+        function initReviews() {
+            try {
+                const stored = localStorage.getItem("keyas_makeover_reviews_v1");
+                reviewsData = stored ? JSON.parse(stored) : [...DEFAULT_REVIEWS];
+            } catch (err) {
+                reviewsData = [...DEFAULT_REVIEWS];
+            }
+
+            renderReviews();
+
+            const starBtns = document.querySelectorAll(".star-btn");
+            const ratingInput = document.getElementById("reviewRatingInput");
+
+            starBtns.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const val = parseInt(btn.dataset.star, 10);
+                    ratingInput.value = val;
+                    updateStarUI(val);
+                });
+            });
+
+            const reviewForm = document.getElementById("reviewForm");
+            const reviewSubmitBtn = document.getElementById("reviewSubmitBtn");
+
+            if (reviewForm) {
+                reviewForm.addEventListener("submit", async (e) => {
+                    e.preventDefault();
+
+                    const name = document.getElementById("reviewerName").value.trim();
+                    const service = document.getElementById("reviewService").value;
+                    const text = document.getElementById("reviewText").value.trim();
+                    const rating = parseInt(ratingInput.value, 10) || 5;
+
+                    if (!name || !text) return;
+
+                    if (reviewSubmitBtn) {
+                        reviewSubmitBtn.disabled = true;
+                        reviewSubmitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-1.5"></i> Submitting...';
+                    }
+
+                    const newReview = {
+                        formType: "review",
+                        name,
+                        service,
+                        rating,
+                        text,
+                        date: "Just now",
+                        submittedAt: new Date().toISOString()
+                    };
+
+                    await sendToDatabase(DATABASE_CONFIG.REVIEW_ENDPOINT, newReview);
+
+                    reviewsData.unshift(newReview);
+                    try {
+                        localStorage.setItem("keyas_makeover_reviews_v1", JSON.stringify(reviewsData));
+                    } catch (err) {
+                        console.warn("Could not persist review to localStorage:", err);
+                    }
+
+                    renderReviews();
+                    reviewForm.reset();
+                    ratingInput.value = 5;
+                    updateStarUI(5);
+                    closeAppModal("reviewModal");
+
+                    if (reviewSubmitBtn) {
+                        reviewSubmitBtn.disabled = false;
+                        reviewSubmitBtn.innerHTML = 'Submit Review <i class="fa-solid fa-star ml-1.5"></i>';
+                    }
+
+                    showToast("Thank You!", "Your review has been published.");
+                });
+            }
+        }
+
+        function updateStarUI(selectedRating) {
+            document.querySelectorAll(".star-btn").forEach(btn => {
+                const val = parseInt(btn.dataset.star, 10);
+                btn.classList.toggle("text-amber-400", val <= selectedRating);
+                btn.classList.toggle("text-slate-300", val > selectedRating);
+            });
+        }
+
+        function renderReviews() {
+            const listEl = document.getElementById("reviewsList");
+            const avgEl = document.getElementById("avgRatingDisplay");
+            const countEl = document.getElementById("totalReviewsDisplay");
+
+            if (!listEl) return;
+
+            const total = reviewsData.length;
+            const avg = total > 0
+                ? (reviewsData.reduce((sum, r) => sum + (Number(r.rating) || 5), 0) / total).toFixed(1)
+                : "5.0";
+
+            if (avgEl) avgEl.textContent = avg;
+            if (countEl) countEl.textContent = `${total} verified review${total === 1 ? "" : "s"}`;
+
+            listEl.innerHTML = reviewsData.slice(0, 6).map(rev => {
+                const ratingNum = Math.min(5, Math.max(1, Number(rev.rating) || 5));
+                let stars = "";
+                for (let i = 1; i <= 5; i++) {
+                    stars += `<i class="fa-solid fa-star ${i <= ratingNum ? 'text-amber-400' : 'text-slate-200'}"></i>`;
+                }
+
+                return `
+                    <div class="bg-white p-4 rounded-2xl border border-rose-200 border-b-[4px] border-b-rose-300 shadow-[0_10px_20px_-8px_rgba(225,29,72,0.16)] hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <div class="text-xs flex gap-0.5">${stars}</div>
+                                <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-rose-50 text-rose-700">${escapeHtml(rev.service)}</span>
+                            </div>
+                            <p class="text-slate-600 text-xs sm:text-sm leading-snug italic">"${escapeHtml(rev.text)}"</p>
+                        </div>
+                        <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center gap-2.5">
+                            <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-rose-500 to-amber-400 text-white font-bold text-xs flex items-center justify-center">
+                                ${escapeHtml(rev.name.charAt(0).toUpperCase())}
+                            </div>
+                            <div>
+                                <div class="font-semibold text-xs text-slate-900">${escapeHtml(rev.name)}</div>
+                                <div class="text-[11px] text-slate-400">${escapeHtml(rev.date)}</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        function initBookingForm() {
+            const bookingForm = document.getElementById("bookingForm");
+            const bookingSubmitBtn = document.getElementById("bookingSubmitBtn");
+            const dateInput = document.getElementById("bookDate");
+
+            if (dateInput) {
+                const today = new Date().toISOString().split("T")[0];
+                dateInput.min = today;
+            }
+
+            if (!bookingForm) return;
+
+            bookingForm.addEventListener("submit", async (e) => {
+                e.preventDefault();
+
+                const payload = {
+                    formType: "booking",
+                    name: document.getElementById("bookName").value.trim(),
+                    phone: document.getElementById("bookPhone").value.trim(),
+                    eventDate: document.getElementById("bookDate").value,
+                    category: document.getElementById("bookCategory").value,
+                    notes: document.getElementById("bookMessage").value.trim(),
+                    submittedAt: new Date().toISOString()
+                };
+
+                if (!payload.name || !payload.phone || !payload.eventDate) return;
+
+                if (bookingSubmitBtn) {
+                    bookingSubmitBtn.disabled = true;
+                    bookingSubmitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-1.5"></i> Sending Request...';
+                }
+
+                await sendToDatabase(DATABASE_CONFIG.BOOKING_ENDPOINT, payload);
+
+                bookingForm.reset();
+                closeAppModal("bookingModal");
+
+                if (bookingSubmitBtn) {
+                    bookingSubmitBtn.disabled = false;
+                    bookingSubmitBtn.innerHTML = 'Confirm Booking Request <i class="fa-solid fa-paper-plane ml-1.5"></i>';
+                }
+
+                showToast("Booking Request Sent!", `Thank you, ${payload.name}. Keya's Makeover will contact you shortly.`);
+            });
+        }
+
+        let toastTimer = null;
+        function showToast(title, message) {
+            const box = document.getElementById("toastBox");
+            const titleEl = document.getElementById("toastTitle");
+            const msgEl = document.getElementById("toastMessage");
+            if (!box || !titleEl || !msgEl) return;
+
+            titleEl.textContent = title;
+            msgEl.textContent = message;
+            box.classList.remove("hidden");
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                box.classList.add("hidden");
+            }, 4000);
+        }
+
+        function escapeHtml(str) {
+            return String(str ?? "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+        }
+    </script>
+</body>
+</html>
